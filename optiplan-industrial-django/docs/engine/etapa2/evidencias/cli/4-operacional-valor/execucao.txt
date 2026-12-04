@@ -1,0 +1,5 @@
+comando: python -m optiplan_engine operational --xlsm /home/claude/audit/v10.xlsm --objective value --out docs/engine/etapa2/evidencias/cli/4-operacional-valor
+inicio_utc: 2026-11-30T10:48:47Z
+fim_utc: 2026-11-30T10:49:05Z
+duracao_s: 17.45
+codigo_de_saida: 2

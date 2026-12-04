@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+staticfiles/
+media/
+.pytest_cache/
+# backups de banco nunca devem ser versionados
+backup_*.sql
+*.dump
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+
+# saídas da CLI do motor (relatórios e execuções); não versionar
+engine_runs/

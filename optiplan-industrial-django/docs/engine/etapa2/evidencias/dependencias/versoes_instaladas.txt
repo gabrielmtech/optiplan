@@ -1,0 +1,13 @@
+absl-py==2.5.1
+Django==5.2.19
+django-filter==25.2
+djangorestframework==3.16.1
+drf-spectacular==0.29.0
+highspy==1.16.0
+numpy==2.5.5
+openpyxl==3.1.5
+ortools==9.15.6755
+pandas==2.3.3
+protobuf==6.33.6
+psycopg==3.3.9
+python-dotenv==1.2.4

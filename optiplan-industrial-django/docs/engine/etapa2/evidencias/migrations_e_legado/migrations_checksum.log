@@ -1,0 +1,8 @@
+== 1) migrations 0001-0003: checksum contra os arquivos que você enviou
+0001_initial.py: OK
+0002_repair_missing_oee_tables.py: OK
+0003_purchaseorder_capacityoverride_inventoryitem_and_more.py: OK
+0001_initial.py
+0002_repair_missing_oee_tables.py
+0003_purchaseorder_capacityoverride_inventoryitem_and_more.py
+__init__.py

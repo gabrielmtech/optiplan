@@ -1,0 +1,10 @@
+test_calendario_reproduz_horas_disponiveis_do_v10 (tests.engine.test_capacity_calendar.CapacityTests.test_calendario_reproduz_horas_disponiveis_do_v10) ... ok
+test_oee_sobre_o_tempo_uma_unica_vez (tests.engine.test_capacity_calendar.CapacityTests.test_oee_sobre_o_tempo_uma_unica_vez) ... ok
+test_paradas_planejadas_removidas_do_fim (tests.engine.test_capacity_calendar.CapacityTests.test_paradas_planejadas_removidas_do_fim) ... ok
+test_turno_3_continuo_com_excecoes_de_segunda_e_sabado (tests.engine.test_capacity_calendar.CapacityTests.test_turno_3_continuo_com_excecoes_de_segunda_e_sabado) ... ok
+test_turno_inexistente_sem_janelas (tests.engine.test_capacity_calendar.CapacityTests.test_turno_inexistente_sem_janelas) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

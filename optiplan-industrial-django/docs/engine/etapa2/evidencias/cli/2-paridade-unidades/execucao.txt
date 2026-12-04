@@ -1,0 +1,5 @@
+comando: python -m optiplan_engine parity --xlsm /home/claude/audit/v10.xlsm --objective units --out docs/engine/etapa2/evidencias/cli/2-paridade-unidades
+inicio_utc: 2026-11-30T10:48:12Z
+fim_utc: 2026-11-30T10:48:30Z
+duracao_s: 18.2
+codigo_de_saida: 0

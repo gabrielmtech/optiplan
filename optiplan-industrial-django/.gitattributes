@@ -1,0 +1,6 @@
+# Normaliza finais de linha (evita problemas CRLF/LF entre Windows e contêineres Linux).
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+# As migrations já aplicadas são imutáveis: não reescrever finais de linha ao versionar.
+planning/migrations/*.py -text

@@ -1,0 +1,15 @@
+test_cabecalhos_deslocados_sao_detectados (tests.engine.test_loader_normalizer.LoaderTests.test_cabecalhos_deslocados_sao_detectados) ... ok
+test_codigos_sempre_texto (tests.engine.test_loader_normalizer.LoaderTests.test_codigos_sempre_texto) ... ok
+test_coluna_obrigatoria_ausente_gera_erro_claro (tests.engine.test_loader_normalizer.LoaderTests.test_coluna_obrigatoria_ausente_gera_erro_claro) ... ok
+test_importa_e_preserva_codigos (tests.engine.test_loader_normalizer.LoaderTests.test_importa_e_preserva_codigos) ... ok
+test_v10_real (tests.engine.test_loader_normalizer.LoaderTests.test_v10_real) ... ok
+test_as_is_preserva_duplicatas_e_substitui_lote_em_branco_com_registro (tests.engine.test_loader_normalizer.NormalizerTests.test_as_is_preserva_duplicatas_e_substitui_lote_em_branco_com_registro) ... ok
+test_equipamento_sem_capacidade_e_produto_sem_rota_sao_registrados (tests.engine.test_loader_normalizer.NormalizerTests.test_equipamento_sem_capacidade_e_produto_sem_rota_sao_registrados) ... ok
+test_normalized_remove_duplicatas_e_usa_linha_com_demanda (tests.engine.test_loader_normalizer.NormalizerTests.test_normalized_remove_duplicatas_e_usa_linha_com_demanda) ... ok
+test_politica_invalida (tests.engine.test_loader_normalizer.NormalizerTests.test_politica_invalida) ... ok
+test_rota_de_uma_unica_etapa_e_registrada_sem_alterar_dados (tests.engine.test_loader_normalizer.NormalizerTests.test_rota_de_uma_unica_etapa_e_registrada_sem_alterar_dados) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 16.169s
+
+OK

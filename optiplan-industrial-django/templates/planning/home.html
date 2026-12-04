@@ -1,0 +1,14 @@
+{% extends "planning/base.html" %}{% block title %}OptiPlan Industrial{% endblock %}
+{% block content %}
+<h2>Visão geral</h2><div class="grid">
+<div class="card">Produtos<div class="metric">{{ products }}</div></div>
+<div class="card">Equipamentos<div class="metric">{{ equipment }}</div></div>
+<div class="card">Rotas<div class="metric">{{ routes }}</div></div>
+<div class="card">Etapas de rota<div class="metric">{{ route_steps }}</div></div>
+<div class="card">Registros de OEE<div class="metric">{{ oee_records }}</div></div>
+<div class="card">Cenários<div class="metric">{{ scenarios }}</div></div>
+</div>
+<div class="panel"><h3>Comece por aqui</h3><p>Explore rotas, visualize os recursos compartilhados e configure os dados de OEE.</p>
+<p><a class="btn" href="/rotas/">Explorar rotas</a> <a class="btn" href="/fluxo-industrial/">Mapa industrial</a> <a class="btn" href="/oee/">Consultar OEE</a></p>
+<p class="muted">Paradas cadastradas: {{ downtimes }} · Cadastros e manutenção disponíveis no Django Admin.</p></div>
+{% endblock %}

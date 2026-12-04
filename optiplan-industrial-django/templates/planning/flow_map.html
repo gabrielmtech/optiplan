@@ -1,0 +1,14 @@
+{% extends "planning/base.html" %}{% block title %}Fluxo industrial · OptiPlan{% endblock %}
+{% block content %}
+<h2>Mapa geral de recursos industriais</h2>
+<p class="muted">Visão dos equipamentos cadastrados, linhas associadas e ligações de fluxo configuradas. Equipamentos compartilhados aparecem uma única vez.</p>
+<div class="panel"><h3>Equipamentos e linhas</h3><div class="flowgrid">
+{% for item in items %}<div class="flowcard"><b>{{ item.equipment.name }}</b><p class="muted">{{ item.equipment.stage }} · {{ item.equipment.sector }}</p>
+<p>{% for line in item.lines %}<span class="pill">{{ line.name }}</span> {% empty %}<span class="muted">Linha ainda não associada</span>{% endfor %}</p>
+<small class="muted">Entradas: {{ item.incoming }} · Saídas: {{ item.outgoing }}</small></div>{% empty %}<p>Nenhum equipamento cadastrado.</p>{% endfor %}
+</div></div>
+<div class="panel"><h3>Ligações de fluxo cadastradas</h3><table><thead><tr><th>Origem</th><th>Tipo</th><th>Destino</th><th>Produto</th></tr></thead><tbody>
+{% for f in flows %}<tr><td>{{ f.upstream.name }}</td><td>{{ f.get_dependency_type_display }}</td><td>{{ f.downstream.name }}</td><td>{{ f.product|default:"Todos / não especificado" }}</td></tr>
+{% empty %}<tr><td colspan="4" class="muted">Ainda não existem ligações configuradas. Cadastre-as em Administração → Ligações de fluxo.</td></tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}

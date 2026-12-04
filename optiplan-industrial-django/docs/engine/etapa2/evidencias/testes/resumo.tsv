@@ -1,0 +1,7 @@
+modulo	cobre	testes	resultado	codigo_de_saida	duracao_s	log
+test_loader_normalizer	carregador V10 (cabeçalhos deslocados, códigos como texto, V10 real) e normalizador	10	OK	0	16.7	docs/engine/etapa2/evidencias/testes/test_loader_normalizer.log
+test_capacity_calendar	OEE sobre o tempo, calendário (reprodução das Horas Disponíveis dos 6 turnos), paradas	5	OK	0	0.06	docs/engine/etapa2/evidencias/testes/test_capacity_calendar.log
+test_models	MILP paridade e operacional, estratégias, bloqueio financeiro, solvers	26	OK	0	0.49	docs/engine/etapa2/evidencias/testes/test_models.log
+test_sequencer	sequenciador: setup por troca de código, campanha, retomada de lote, turnos	20	OK	0	0.08	docs/engine/etapa2/evidencias/testes/test_sequencer.log
+test_rules_flow_materials_adapters	regras de campanha/papéis, buffer, perdas, materiais, monitorador	18	OK	0	0.07	docs/engine/etapa2/evidencias/testes/test_rules_flow_materials_adapters.log
+test_orchestrator	orquestração ponta a ponta, paridade lado a lado, histórico, V10 real	19	OK	0	51.45	docs/engine/etapa2/evidencias/testes/test_orchestrator.log

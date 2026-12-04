@@ -1,0 +1,49 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-optiplan}
+      POSTGRES_USER: ${POSTGRES_USER:-optiplan}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-optiplan}
+    ports:
+      # O acesso local ao banco continua em localhost:5432 (pgAdmin, DBeaver, psql no Windows).
+      # Por padrão a porta só aceita conexões desta máquina (127.0.0.1); antes ficava aberta a toda a rede.
+      # Para liberar à rede, defina POSTGRES_BIND=0.0.0.0 no .env (não recomendado). Para mudar a porta local,
+      # defina POSTGRES_HOST_PORT (a porta interna entre os contêineres continua sendo 5432).
+      - "${POSTGRES_BIND:-127.0.0.1}:${POSTGRES_HOST_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-optiplan} -d ${POSTGRES_DB:-optiplan}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build: .
+    # Não executa mais "makemigrations" na subida (isso gerava arquivos de migration soltos no seu disco).
+    # As migrations versionadas só são APLICADAS se RUN_MIGRATIONS_ON_START=1 estiver no .env; caso contrário
+    # o contêiner apenas avisa quando houver migration pendente. Veja README.md.
+    command:
+      - sh
+      - -c
+      - |
+        if [ "$${RUN_MIGRATIONS_ON_START:-0}" = "1" ]; then
+          python manage.py migrate --noinput
+        else
+          python manage.py migrate --check >/dev/null 2>&1 || echo "AVISO: ha migrations pendentes ou o banco ainda nao foi preparado. Execute: docker compose exec web python manage.py migrate"
+        fi
+        exec python manage.py runserver 0.0.0.0:8000
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

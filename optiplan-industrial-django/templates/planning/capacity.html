@@ -1,0 +1,18 @@
+{% extends "planning/base.html" %}{% block title %}Capacidade · OptiPlan{% endblock %}
+{% block content %}<h2>Simulação inicial de capacidade</h2><p class="muted">Estimativa por etapa usando velocidade cadastrada e OEE da referência escolhida. Ainda não representa um plano de produção agendado.</p>
+<div class="panel"><form method="get" style="display:flex;gap:14px;flex-wrap:wrap;align-items:end">
+<div><label><b>Cenário</b></label><br><select name="scenario">{% for s in scenarios %}<option value="{{ s.pk }}" {% if scenario.pk == s.pk %}selected{% endif %}>{{ s.name }} · {{ s.get_oee_reference_display }}</option>{% endfor %}</select></div>
+<div><label><b>Produto</b></label><br><select name="product">{% for p in products %}<option value="{{ p.pk }}" {% if product.pk == p.pk %}selected{% endif %}>{{ p.official_code }} — {{ p.name }}</option>{% endfor %}</select></div>
+<div><label><b>Horas disponíveis</b></label><br><input type="number" name="hours" min="0" max="744" step="0.5" value="{{ hours }}"></div>
+<button class="btn" type="submit">Calcular</button></form>
+{% if not scenarios %}<p class="warning">Cadastre um cenário em Administração → Cenários de planejamento.</p>{% elif scenario and product %}
+<h3>{{ product.official_code }} — {{ product.name }}</h3><p>Referência: <b>{{ scenario.get_oee_reference_display }}</b> · {{ hours }} horas informadas</p>
+<table><thead><tr><th>Etapa</th><th>Equipamento</th><th>Velocidade (un/h)</th><th>OEE usado</th><th>Horas efetivas</th><th>Capacidade estimada</th><th>Diagnóstico</th></tr></thead><tbody>
+{% for r in results %}<tr><td>{{ r.step.sequence }}. {{ r.step.stage }}</td><td>{{ r.step.equipment.name }}</td><td>{{ r.step.speed_units_hour|default:"—" }}</td>
+<td>{% if r.oee is not None %}{{ r.oee_percent|floatformat:1 }}%{% else %}—{% endif %}</td>
+<td>{% if r.effective_hours is not None %}{{ r.effective_hours|floatformat:2 }}{% else %}—{% endif %}</td>
+<td>{% if r.capacity is not None %}<b>{{ r.capacity|floatformat:0 }} un.</b>{% else %}—{% endif %}</td>
+<td>{% if r.missing %}<span class="warning">Dado faltante: {{ r.oee_source }}</span>{% else %}<span class="pill">{{ r.oee_source }}</span>{% endif %}</td></tr>{% endfor %}
+</tbody></table>
+{% else %}<p>Selecione cenário e produto para simular.</p>{% endif %}</div>
+{% endblock %}

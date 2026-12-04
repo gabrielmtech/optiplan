@@ -1,0 +1,25 @@
+test_calendario_esgotado_marca_quantidade_nao_programada (tests.engine.test_sequencer.CalendarioETurnos.test_calendario_esgotado_marca_quantidade_nao_programada) ... ok
+test_producao_pausa_no_fim_do_turno_e_continua_no_proximo (tests.engine.test_sequencer.CalendarioETurnos.test_producao_pausa_no_fim_do_turno_e_continua_no_proximo) ... ok
+test_setup_atravessa_turnos_sem_ser_truncado (tests.engine.test_sequencer.CalendarioETurnos.test_setup_atravessa_turnos_sem_ser_truncado) ... ok
+test_contagem_reinicia_na_retomada (tests.engine.test_sequencer.CampanhaDeValidacao.test_contagem_reinicia_na_retomada) ... ok
+test_relogio_corre_durante_paradas (tests.engine.test_sequencer.CampanhaDeValidacao.test_relogio_corre_durante_paradas) ... ok
+test_sem_campanha_configurada_nao_ha_vencimento (tests.engine.test_sequencer.CampanhaDeValidacao.test_sem_campanha_configurada_nao_ha_vencimento) ... ok
+test_troca_de_codigo_antes_do_vencimento_reinicia_a_campanha (tests.engine.test_sequencer.CampanhaDeValidacao.test_troca_de_codigo_antes_do_vencimento_reinicia_a_campanha) ... ok
+test_troca_de_codigo_e_vencimento_juntos_geram_um_unico_setup (tests.engine.test_sequencer.CampanhaDeValidacao.test_troca_de_codigo_e_vencimento_juntos_geram_um_unico_setup) ... ok
+test_vencimento_exatamente_no_fim_do_lote_exige_setup_antes_do_proximo (tests.engine.test_sequencer.CampanhaDeValidacao.test_vencimento_exatamente_no_fim_do_lote_exige_setup_antes_do_proximo) ... ok
+test_vencimento_no_fim_sem_proximo_lote_nao_gera_setup (tests.engine.test_sequencer.CampanhaDeValidacao.test_vencimento_no_fim_sem_proximo_lote_nao_gera_setup) ... ok
+test_vencimento_no_meio_do_lote_interrompe_e_retoma_o_mesmo_lote (tests.engine.test_sequencer.CampanhaDeValidacao.test_vencimento_no_meio_do_lote_interrompe_e_retoma_o_mesmo_lote) ... ok
+test_mesmo_codigo_nao_gera_setup (tests.engine.test_sequencer.SetupPorTrocaDeCodigo.test_mesmo_codigo_nao_gera_setup) ... ok
+test_ordem_deterministica (tests.engine.test_sequencer.SetupPorTrocaDeCodigo.test_ordem_deterministica) ... ok
+test_setup_com_tempo_fixo_por_equipamento (tests.engine.test_sequencer.SetupPorTrocaDeCodigo.test_setup_com_tempo_fixo_por_equipamento) ... ok
+test_setup_inicial_conservador_ou_desligado (tests.engine.test_sequencer.SetupPorTrocaDeCodigo.test_setup_inicial_conservador_ou_desligado) ... ok
+test_troca_de_codigo_gera_setup_obrigatorio (tests.engine.test_sequencer.SetupPorTrocaDeCodigo.test_troca_de_codigo_gera_setup_obrigatorio) ... ok
+test_detecta_producao_apos_vencimento_de_campanha (tests.engine.test_sequencer.ValidacaoDaLinhaDoTempo.test_detecta_producao_apos_vencimento_de_campanha) ... ok
+test_detecta_producao_fora_do_calendario (tests.engine.test_sequencer.ValidacaoDaLinhaDoTempo.test_detecta_producao_fora_do_calendario) ... ok
+test_detecta_troca_de_codigo_sem_setup (tests.engine.test_sequencer.ValidacaoDaLinhaDoTempo.test_detecta_troca_de_codigo_sem_setup) ... ok
+test_linha_do_tempo_valida_passa (tests.engine.test_sequencer.ValidacaoDaLinhaDoTempo.test_linha_do_tempo_valida_passa) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK

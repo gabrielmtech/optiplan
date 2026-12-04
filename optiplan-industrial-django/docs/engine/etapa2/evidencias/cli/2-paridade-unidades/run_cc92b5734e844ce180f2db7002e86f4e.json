@@ -1,0 +1,3312 @@
+{
+  "schema_version": "1.0",
+  "engine_version": "0.1.0",
+  "run_id": "cc92b5734e844ce180f2db7002e86f4e",
+  "created_at": "2026-11-30T10:48:29.835685+00:00",
+  "status": "ok",
+  "mode": "parity",
+  "objective": "units",
+  "data_policy": "normalized",
+  "message": "",
+  "reference_label": "Referência: modelo do V10 RECONSTRUÍDO a partir dos valores salvos no arquivo; NÃO é um resultado resolvido pelo Excel/OpenSolver nem um resultado oficial da equipe.",
+  "request": {
+    "mode": "parity",
+    "xlsm_path": "/home/claude/audit/v10.xlsm",
+    "data_policy": "normalized",
+    "objective": "units",
+    "solver": "cbc",
+    "price_unit": "unconfirmed",
+    "campaign_days": null,
+    "campaign_validated": false,
+    "roles": {},
+    "initial_codes": {},
+    "assume_initial_setup": true,
+    "max_iterations": 6,
+    "time_limit_s": 60.0,
+    "rel_gap": null,
+    "user": "",
+    "scenario_id": "",
+    "schema_version": "1.0",
+    "tem_monitor": false,
+    "tem_bom": false
+  },
+  "input_fingerprint": "63fbe6b7589b8a48354ce4444e844d38000cd37cd1011abb842a5799abb3b85d",
+  "data_source": {
+    "origem": "/home/claude/audit/v10.xlsm",
+    "contagens": {
+      "produtos": 92,
+      "rotas": 222,
+      "variaveis": 228,
+      "linhas_de_etapa": 628,
+      "equipamentos": 28,
+      "linhas_de_demanda": 106
+    },
+    "tabelas": {
+      "rotas_abertas": {
+        "aba": "Simulação",
+        "tabela": "Rotas_Abertas",
+        "linhas": 628
+      },
+      "volume_consolidado": {
+        "aba": "Simulação",
+        "tabela": "Volume_Consolidado",
+        "linhas": 228
+      },
+      "volume_exclusivo": {
+        "aba": "Simulação",
+        "tabela": "Volume_Exclusivo",
+        "linhas": 106
+      },
+      "equipamentos_sim": {
+        "aba": "Simulação",
+        "tabela": "Equipamentos__2",
+        "linhas": 28
+      },
+      "equipamentos_cad": {
+        "aba": "Equipamentos",
+        "tabela": "Tabela212",
+        "linhas": 61
+      },
+      "cal_turnos": {
+        "aba": "Calendário",
+        "tabela": "Tabela111",
+        "linhas": 7
+      },
+      "cal_excecoes": {
+        "aba": "Calendário",
+        "tabela": "Tabela7",
+        "linhas": 4
+      },
+      "cal_feriados": {
+        "aba": "Calendário",
+        "tabela": "Tabela14",
+        "linhas": 15
+      },
+      "cal_cenarios": {
+        "aba": "Calendário",
+        "tabela": "Tabela16",
+        "linhas": 12
+      }
+    },
+    "cenario": "Fevereiro"
+  },
+  "solver": {
+    "nome": "ortools-cbc",
+    "versao": "Cbc 2.10.12",
+    "opcoes": {
+      "time_limit_s": 60.0,
+      "rel_gap": 0.001
+    },
+    "status": "optimal",
+    "tempo_s": 0.018648147583007812
+  },
+  "runtime_s": 0.06470346450805664,
+  "objective_value": 39701611.994,
+  "totals": {
+    "demanda_caixas": 5881041.356347476,
+    "volume_planejado_caixas": 3838682.018,
+    "cobertura": 0.6527214799904214,
+    "unidades": 39701611.994,
+    "lotes": 538,
+    "variaveis_ativas": 50,
+    "modelo": {
+      "variaveis": 222,
+      "restricoes": 120
+    }
+  },
+  "plan": [
+    {
+      "produto": "941",
+      "rota": 11,
+      "lotes": 3,
+      "tamanho_lote": 27500.0,
+      "volume_caixas": 82500.0,
+      "unidades": 660000.0,
+      "equipamentos": [
+        "COMPRESSORA KILLIAN CEF",
+        "ENCARTUCHADEIRA VERTOPAC CEF",
+        "ESTUFA HOGNER CEF 05",
+        "PESAGEM CEF"
+      ]
+    },
+    {
+      "produto": "4706",
+      "rota": 15,
+      "lotes": 6,
+      "tamanho_lote": 8125.0,
+      "volume_caixas": 48750.0,
+      "unidades": 487500.0,
+      "equipamentos": [
+        "COMPRESSORA KILLIAN CEF",
+        "EMBLISTADEIRA BLISTERFLEX CEF",
+        "ESTUFA HOGNER CEF 03",
+        "PESAGEM CEF"
+      ]
+    },
+    {
+      "produto": "3421",
+      "rota": 5,
+      "lotes": 4,
+      "tamanho_lote": 100000.0,
+      "volume_caixas": 400000.0,
+      "unidades": 4000000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA CPR - CEFA",
+        "ESTUFA HOGNER CEF 04",
+        "PESAGEM CEF BOX 01 PREDIO LIQ"
+      ]
+    },
+    {
+      "produto": "3019",
+      "rota": 6,
+      "lotes": 2,
+      "tamanho_lote": 27500.0,
+      "volume_caixas": 55000.0,
+      "unidades": 440000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA VERTOPAC CEF",
+        "PESAGEM CEF BOX 01 PREDIO LIQ"
+      ]
+    },
+    {
+      "produto": "9201",
+      "rota": 1,
+      "lotes": 6,
+      "tamanho_lote": 34285.714,
+      "volume_caixas": 205714.28399999999,
+      "unidades": 4319999.964,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 PEN",
+        "ENCARTUCHADEIRA VERTOPACK PEN",
+        "PESAGEM PEN"
+      ]
+    },
+    {
+      "produto": "2150",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 3820.0,
+      "volume_caixas": 3820.0,
+      "unidades": 191000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "5928",
+      "rota": 1,
+      "lotes": 2,
+      "tamanho_lote": 45000.0,
+      "volume_caixas": 90000.0,
+      "unidades": 90000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "Lanç.27.01",
+      "rota": 1,
+      "lotes": 3,
+      "tamanho_lote": 10000.0,
+      "volume_caixas": 30000.0,
+      "unidades": 30000.0,
+      "equipamentos": [
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "1876",
+      "rota": 1,
+      "lotes": 3,
+      "tamanho_lote": 9600.0,
+      "volume_caixas": 28800.0,
+      "unidades": 2419200.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 PEN",
+        "ENCARTUCHADEIRA VERTOPACK PEN",
+        "PESAGEM PEN BOX 01 PREDIO LIQ"
+      ]
+    },
+    {
+      "produto": "5118",
+      "rota": 2,
+      "lotes": 1,
+      "tamanho_lote": 9600.0,
+      "volume_caixas": 9600.0,
+      "unidades": 806400.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 PEN",
+        "ENCARTUCHADEIRA VERTOPACK PEN",
+        "PESAGEM PEN"
+      ]
+    },
+    {
+      "produto": "165",
+      "rota": 1,
+      "lotes": 12,
+      "tamanho_lote": 48000.0,
+      "volume_caixas": 576000.0,
+      "unidades": 576000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "3344",
+      "rota": 1,
+      "lotes": 6,
+      "tamanho_lote": 10400.0,
+      "volume_caixas": 62400.0,
+      "unidades": 312000.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 01 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "9206",
+      "rota": 2,
+      "lotes": 5,
+      "tamanho_lote": 1440.0,
+      "volume_caixas": 7200.0,
+      "unidades": 3600000.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 PEN",
+        "ENCARTUCHADEIRA VERTOPACK PEN",
+        "PESAGEM PEN"
+      ]
+    },
+    {
+      "produto": "6847",
+      "rota": 2,
+      "lotes": 9,
+      "tamanho_lote": 1040.0,
+      "volume_caixas": 9360.0,
+      "unidades": 468000.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 02 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "4534",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 24844.72,
+      "volume_caixas": 24844.72,
+      "unidades": 24844.72,
+      "equipamentos": [
+        "ENCARTUCHADEIRA VERTOPACK PEN"
+      ]
+    },
+    {
+      "produto": "6848",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 5200.0,
+      "volume_caixas": 5200.0,
+      "unidades": 26000.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BPF5 01 - INJ",
+        "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "1419",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 1490.0,
+      "volume_caixas": 1490.0,
+      "unidades": 107280.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 01 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "790",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 90000.0,
+      "volume_caixas": 90000.0,
+      "unidades": 90000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L1",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "859",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 34000.0,
+      "volume_caixas": 34000.0,
+      "unidades": 34000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "1441",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 126000.0,
+      "volume_caixas": 126000.0,
+      "unidades": 126000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L1",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "2666",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 191000.0,
+      "volume_caixas": 191000.0,
+      "unidades": 191000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "2145",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 1000.0,
+      "volume_caixas": 1000.0,
+      "unidades": 50000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L2",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "2228",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 73000.0,
+      "volume_caixas": 73000.0,
+      "unidades": 73000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L2",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "9070",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 4181.82,
+      "volume_caixas": 4181.82,
+      "unidades": 209091.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BPF5 01 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "2965",
+      "rota": 1,
+      "lotes": 74,
+      "tamanho_lote": 520.0,
+      "volume_caixas": 38480.0,
+      "unidades": 38480.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "2743",
+      "rota": 1,
+      "lotes": 3,
+      "tamanho_lote": 73000.0,
+      "volume_caixas": 219000.0,
+      "unidades": 219000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L2"
+      ]
+    },
+    {
+      "produto": "2751",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 41500.0,
+      "volume_caixas": 41500.0,
+      "unidades": 41500.0,
+      "equipamentos": [
+        "PESAGEM LIQ BOX 01",
+        "VERTOPAC WADA"
+      ]
+    },
+    {
+      "produto": "3637",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 2000.0,
+      "volume_caixas": 2000.0,
+      "unidades": 100000.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BPF5 01 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "2766",
+      "rota": 1,
+      "lotes": 45,
+      "tamanho_lote": 2000.0,
+      "volume_caixas": 90000.0,
+      "unidades": 90000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L2",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "2767",
+      "rota": 1,
+      "lotes": 22,
+      "tamanho_lote": 2000.0,
+      "volume_caixas": 44000.0,
+      "unidades": 44000.0,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L2",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "2886",
+      "rota": 2,
+      "lotes": 31,
+      "tamanho_lote": 4181.82,
+      "volume_caixas": 129636.41999999998,
+      "unidades": 129636.41999999998,
+      "equipamentos": [
+        "ENCARTUCHADEIRA VERTOPAC CEF",
+        "PESAGEM CEF BOX 01 PREDIO LIQ"
+      ]
+    },
+    {
+      "produto": "3225",
+      "rota": 3,
+      "lotes": 40,
+      "tamanho_lote": 520.0,
+      "volume_caixas": 20800.0,
+      "unidades": 10400000.0,
+      "equipamentos": [
+        "COMPRESSORA KILLIAN CEF",
+        "EMBLISTADEIRA BLISTERFLEX CEF",
+        "ESTUFA HOGNER CEF 04",
+        "PESAGEM CEF BOX 01 PREDIO LIQ"
+      ]
+    },
+    {
+      "produto": "3225",
+      "rota": 6,
+      "lotes": 1,
+      "tamanho_lote": 1836.0,
+      "volume_caixas": 1836.0,
+      "unidades": 918000.0,
+      "equipamentos": [
+        "COMPRESSORA KILLIAN CEF",
+        "ESTUFA HOGNER CEF 05",
+        "FABRIMA BP5-CEFA",
+        "PESAGEM CEF BOX 01 PREDIO LIQ"
+      ]
+    },
+    {
+      "produto": "3225",
+      "rota": 16,
+      "lotes": 3,
+      "tamanho_lote": 3659.25,
+      "volume_caixas": 10977.75,
+      "unidades": 5488875.0,
+      "equipamentos": [
+        "COMPRESSORA KILLIAN CEF",
+        "EMBLISTADEIRA BLISTERFLEX CEF",
+        "ESTUFA HOGNER CEF 05",
+        "PESAGEM CEF"
+      ]
+    },
+    {
+      "produto": "9067",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 3659.25,
+      "volume_caixas": 3659.25,
+      "unidades": 219555.0,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 01 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "3591",
+      "rota": 1,
+      "lotes": 73,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 323522.71400000004,
+      "unidades": 323522.71400000004,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L1",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "3838",
+      "rota": 1,
+      "lotes": 2,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 8863.636,
+      "unidades": 8863.636,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "900017",
+      "rota": 1,
+      "lotes": 38,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 168409.084,
+      "unidades": 168409.084,
+      "equipamentos": [
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "900025",
+      "rota": 5,
+      "lotes": 30,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 132954.54,
+      "unidades": 132954.54,
+      "equipamentos": [
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "9069",
+      "rota": 1,
+      "lotes": 6,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 26590.908000000003,
+      "unidades": 1595454.4800000002,
+      "equipamentos": [
+        "EMBLISTADEIRA BPF5 01 - INJ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "3638",
+      "rota": 1,
+      "lotes": 39,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 172840.902,
+      "unidades": 172840.902,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L1",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "3994",
+      "rota": 1,
+      "lotes": 3,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 13295.454000000002,
+      "unidades": 13295.454000000002,
+      "equipamentos": [
+        "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "9153",
+      "rota": 1,
+      "lotes": 6,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 26590.908000000003,
+      "unidades": 26590.908000000003,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94LIQ L2",
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "4162",
+      "rota": 1,
+      "lotes": 3,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 13295.454000000002,
+      "unidades": 13295.454000000002,
+      "equipamentos": [
+        "PESAGEM LIQ BOX 01",
+        "VERTOPAC WADA"
+      ]
+    },
+    {
+      "produto": "7352",
+      "rota": 4,
+      "lotes": 1,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 4431.818,
+      "unidades": 22159.09,
+      "equipamentos": [
+        "EMBLISTADEIRA BP5 02 - INJ",
+        "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "4699",
+      "rota": 1,
+      "lotes": 1,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 4431.818,
+      "unidades": 22159.09,
+      "equipamentos": [
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "9739",
+      "rota": 1,
+      "lotes": 7,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 31022.726000000002,
+      "unidades": 31022.726000000002,
+      "equipamentos": [
+        "ENCARTUCHADEIRA IMA A-94 COL",
+        "PESAGEM INJ BOX 01"
+      ]
+    },
+    {
+      "produto": "1857",
+      "rota": 1,
+      "lotes": 13,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 57613.634000000005,
+      "unidades": 57613.634000000005,
+      "equipamentos": [
+        "PESAGEM LIQ BOX 01",
+        "VERTOPAC WADA"
+      ]
+    },
+    {
+      "produto": "1859",
+      "rota": 2,
+      "lotes": 6,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 26590.908000000003,
+      "unidades": 26590.908000000003,
+      "equipamentos": [
+        "PESAGEM LIQ BOX 01"
+      ]
+    },
+    {
+      "produto": "1858",
+      "rota": 1,
+      "lotes": 15,
+      "tamanho_lote": 4431.818,
+      "volume_caixas": 66477.27,
+      "unidades": 66477.27,
+      "equipamentos": [
+        "PESAGEM LIQ BOX 01",
+        "VERTOPAC WADA"
+      ]
+    }
+  ],
+  "equipment_load": [
+    {
+      "equipamento": "ENCARTUCHADEIRA IMA A-94 COL",
+      "carga_h": 337.0571476023627,
+      "capacidade_h": 337.0603166666666,
+      "utilizacao": 0.99999059793115
+    },
+    {
+      "equipamento": "EMBLISTADEIRA BP5 PEN",
+      "carga_h": 164.82857142857142,
+      "capacidade_h": 183.1258,
+      "utilizacao": 0.9000838299604502
+    },
+    {
+      "equipamento": "EMBLISTADEIRA BLISTERFLEX CEF",
+      "carga_h": 299.7136567460318,
+      "capacidade_h": 394.6091,
+      "utilizacao": 0.7595203880144472
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA VERTOPACK PEN",
+      "carga_h": 183.52716063492065,
+      "capacidade_h": 276.0000166666666,
+      "utilizacao": 0.6649534404071136
+    },
+    {
+      "equipamento": "PESAGEM LIQ BOX 01",
+      "carga_h": 45.920844183502105,
+      "capacidade_h": 82.3745,
+      "utilizacao": 0.5574643146058805
+    },
+    {
+      "equipamento": "COMPRESSORA KILLIAN CEF",
+      "carga_h": 226.95268790849673,
+      "capacidade_h": 443.56418333333335,
+      "utilizacao": 0.5116569291122056
+    },
+    {
+      "equipamento": "ESTUFA HOGNER CEF 04",
+      "carga_h": 343.36351039260967,
+      "capacidade_h": 686.6048999999999,
+      "utilizacao": 0.5000889309013229
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA IMA A-94LIQ L2",
+      "carga_h": 114.4676302215209,
+      "capacidade_h": 322.6516666666667,
+      "utilizacao": 0.35477154481826395
+    },
+    {
+      "equipamento": "EMBLISTADEIRA BPF5 01 - INJ",
+      "carga_h": 94.72074676923077,
+      "capacidade_h": 271.69335,
+      "utilizacao": 0.3486310826865316
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA IMA A-94LIQ L1",
+      "carga_h": 90.96723074223164,
+      "capacidade_h": 268.07733333333334,
+      "utilizacao": 0.3393320487455049
+    },
+    {
+      "equipamento": "PESAGEM CEF BOX 01 PREDIO LIQ",
+      "carga_h": 115.80618146260767,
+      "capacidade_h": 344.70655,
+      "utilizacao": 0.33595584842413834
+    },
+    {
+      "equipamento": "ESTUFA HOGNER CEF 05",
+      "carga_h": 168.50743107678983,
+      "capacidade_h": 686.6048999999999,
+      "utilizacao": 0.24542124746967264
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA VERTOPAC CEF",
+      "carga_h": 75.17359419767907,
+      "capacidade_h": 372.08649999999994,
+      "utilizacao": 0.2020325762898656
+    },
+    {
+      "equipamento": "EMBLISTADEIRA BP5 01 - INJ",
+      "carga_h": 38.737723214285715,
+      "capacidade_h": 228.86829999999998,
+      "utilizacao": 0.16925770503947343
+    },
+    {
+      "equipamento": "EMBLISTADEIRA BP5 02 - INJ",
+      "carga_h": 34.22823702217126,
+      "capacidade_h": 240.97414999999995,
+      "utilizacao": 0.14204111529046276
+    },
+    {
+      "equipamento": "VERTOPAC WADA",
+      "carga_h": 53.41580413385713,
+      "capacidade_h": 377.7029,
+      "utilizacao": 0.14142280648058866
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA CPR - CEFA",
+      "carga_h": 57.333333333333336,
+      "capacidade_h": 453.52430000000004,
+      "utilizacao": 0.1264173349329536
+    },
+    {
+      "equipamento": "PESAGEM INJ BOX 01",
+      "carga_h": 59.72485546762674,
+      "capacidade_h": 588.09085,
+      "utilizacao": 0.10155719217128907
+    },
+    {
+      "equipamento": "PESAGEM CEF",
+      "carga_h": 26.547491111611162,
+      "capacidade_h": 290.472,
+      "utilizacao": 0.09139432066295947
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+      "carga_h": 20.548732095795486,
+      "capacidade_h": 334.1757999999999,
+      "utilizacao": 0.06149078447869502
+    },
+    {
+      "equipamento": "FABRIMA BP5-CEFA",
+      "carga_h": 16.374642857142856,
+      "capacidade_h": 278.72083333333336,
+      "utilizacao": 0.05874926054616006
+    },
+    {
+      "equipamento": "PESAGEM PEN",
+      "carga_h": 19.768284756310678,
+      "capacidade_h": 501.5341333333333,
+      "utilizacao": 0.039415631843290985
+    },
+    {
+      "equipamento": "ESTUFA HOGNER CEF 03",
+      "carga_h": 11.84366050808314,
+      "capacidade_h": 686.6048999999999,
+      "utilizacao": 0.017249600910338888
+    },
+    {
+      "equipamento": "PESAGEM PEN BOX 01 PREDIO LIQ",
+      "carga_h": 5.246666666666667,
+      "capacidade_h": 344.2401,
+      "utilizacao": 0.015241300088707468
+    },
+    {
+      "equipamento": "TQ-COL 901",
+      "carga_h": 0.0,
+      "capacidade_h": 615.1424166666667,
+      "utilizacao": 0.0
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA ECO 60",
+      "carga_h": 0.0,
+      "capacidade_h": 0.0,
+      "utilizacao": null
+    },
+    {
+      "equipamento": "SALA MANIPULAÇÃO 2.000 LIQ",
+      "carga_h": 0.0,
+      "capacidade_h": 486.52064999999993,
+      "utilizacao": 0.0
+    },
+    {
+      "equipamento": "ENCARTUCHADEIRA ATIPACK CSV CEFA",
+      "carga_h": 0.0,
+      "capacidade_h": 0.0,
+      "utilizacao": null
+    }
+  ],
+  "demand_coverage": [
+    {
+      "produto": "1419",
+      "demanda_referencia_caixas": 2740.6458333333326,
+      "teto_efetivo_caixas": 2740.6458333333326,
+      "volume_planejado_caixas": 1490.0,
+      "nao_atendida_caixas": 1250.6458333333326,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "1441",
+      "demanda_referencia_caixas": 205415.41373294962,
+      "teto_efetivo_caixas": 205415.41373294962,
+      "volume_planejado_caixas": 126000.0,
+      "nao_atendida_caixas": 79415.41373294962,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "165",
+      "demanda_referencia_caixas": 610961.5545784859,
+      "teto_efetivo_caixas": 610961.5545784859,
+      "volume_planejado_caixas": 576000.0,
+      "nao_atendida_caixas": 34961.5545784859,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "167",
+      "demanda_referencia_caixas": 4389.663893589143,
+      "teto_efetivo_caixas": 4389.663893589143,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 4389.663893589143,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "1857",
+      "demanda_referencia_caixas": 59448.09204244914,
+      "teto_efetivo_caixas": 59448.09204244914,
+      "volume_planejado_caixas": 57613.634000000005,
+      "nao_atendida_caixas": 1834.458042449136,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "1858",
+      "demanda_referencia_caixas": 68622.11578122656,
+      "teto_efetivo_caixas": 68622.11578122656,
+      "volume_planejado_caixas": 66477.27,
+      "nao_atendida_caixas": 2144.845781226555,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "1859",
+      "demanda_referencia_caixas": 28832.17216039209,
+      "teto_efetivo_caixas": 28832.17216039209,
+      "volume_planejado_caixas": 26590.908000000003,
+      "nao_atendida_caixas": 2241.2641603920856,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "1876",
+      "demanda_referencia_caixas": 32472.217306641523,
+      "teto_efetivo_caixas": 32472.217306641523,
+      "volume_planejado_caixas": 28800.0,
+      "nao_atendida_caixas": 3672.2173066415235,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "1985",
+      "demanda_referencia_caixas": 95263.75,
+      "teto_efetivo_caixas": 95263.75,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 95263.75,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2029",
+      "demanda_referencia_caixas": 66110.52420277802,
+      "teto_efetivo_caixas": 66110.52420277802,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 66110.52420277802,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2145",
+      "demanda_referencia_caixas": 1202.796666666667,
+      "teto_efetivo_caixas": 1202.796666666667,
+      "volume_planejado_caixas": 1000.0,
+      "nao_atendida_caixas": 202.79666666666708,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2146",
+      "demanda_referencia_caixas": 64.16083333333333,
+      "teto_efetivo_caixas": 64.16083333333333,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 64.16083333333333,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2150",
+      "demanda_referencia_caixas": 4666.666666666667,
+      "teto_efetivo_caixas": 4666.666666666667,
+      "volume_planejado_caixas": 3820.0,
+      "nao_atendida_caixas": 846.666666666667,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2174",
+      "demanda_referencia_caixas": 1978.1052083333323,
+      "teto_efetivo_caixas": 1978.1052083333323,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 1978.1052083333323,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2228",
+      "demanda_referencia_caixas": 113950.70126200518,
+      "teto_efetivo_caixas": 113950.70126200518,
+      "volume_planejado_caixas": 73000.0,
+      "nao_atendida_caixas": 40950.70126200518,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2433",
+      "demanda_referencia_caixas": 560.5185185185186,
+      "teto_efetivo_caixas": 560.5185185185186,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 560.5185185185186,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2659",
+      "demanda_referencia_caixas": 860.016666666667,
+      "teto_efetivo_caixas": 860.016666666667,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 860.016666666667,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2666",
+      "demanda_referencia_caixas": 260671.49444444443,
+      "teto_efetivo_caixas": 260671.49444444443,
+      "volume_planejado_caixas": 191000.0,
+      "nao_atendida_caixas": 69671.49444444443,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2676",
+      "demanda_referencia_caixas": 42253.45431978891,
+      "teto_efetivo_caixas": 42253.45431978891,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 42253.45431978891,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2733",
+      "demanda_referencia_caixas": 34347.81508579496,
+      "teto_efetivo_caixas": 34347.81508579496,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 34347.81508579496,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2743",
+      "demanda_referencia_caixas": 246826.7559375,
+      "teto_efetivo_caixas": 246826.7559375,
+      "volume_planejado_caixas": 219000.0,
+      "nao_atendida_caixas": 27826.755937500013,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2751",
+      "demanda_referencia_caixas": 76798.43639315148,
+      "teto_efetivo_caixas": 76798.43639315148,
+      "volume_planejado_caixas": 41500.0,
+      "nao_atendida_caixas": 35298.43639315148,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2766",
+      "demanda_referencia_caixas": 91916.3500952381,
+      "teto_efetivo_caixas": 91916.3500952381,
+      "volume_planejado_caixas": 90000.0,
+      "nao_atendida_caixas": 1916.3500952381,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2767",
+      "demanda_referencia_caixas": 44104.26361,
+      "teto_efetivo_caixas": 44104.26361,
+      "volume_planejado_caixas": 44000.0,
+      "nao_atendida_caixas": 104.26361000000179,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2805",
+      "demanda_referencia_caixas": 34932.379166666666,
+      "teto_efetivo_caixas": 34932.379166666666,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 34932.379166666666,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2842",
+      "demanda_referencia_caixas": 1356.7804492666664,
+      "teto_efetivo_caixas": 1356.7804492666664,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 1356.7804492666664,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2886",
+      "demanda_referencia_caixas": 132430.84484848482,
+      "teto_efetivo_caixas": 132430.84484848482,
+      "volume_planejado_caixas": 129636.41999999998,
+      "nao_atendida_caixas": 2794.424848484836,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2888",
+      "demanda_referencia_caixas": 5537.87257183099,
+      "teto_efetivo_caixas": 5537.87257183099,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 5537.87257183099,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2930",
+      "demanda_referencia_caixas": 26098.303852586807,
+      "teto_efetivo_caixas": 26098.303852586807,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 26098.303852586807,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2936",
+      "demanda_referencia_caixas": 44503.06841169515,
+      "teto_efetivo_caixas": 44503.06841169515,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 44503.06841169515,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "2965",
+      "demanda_referencia_caixas": 73465.65000000001,
+      "teto_efetivo_caixas": 73465.65000000001,
+      "volume_planejado_caixas": 38480.0,
+      "nao_atendida_caixas": 34985.65000000001,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "30",
+      "demanda_referencia_caixas": 96672.32988925285,
+      "teto_efetivo_caixas": 96672.32988925285,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 96672.32988925285,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3019",
+      "demanda_referencia_caixas": 78460.44642857143,
+      "teto_efetivo_caixas": 78460.44642857143,
+      "volume_planejado_caixas": 55000.0,
+      "nao_atendida_caixas": 23460.446428571435,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3211",
+      "demanda_referencia_caixas": 78054.57719999999,
+      "teto_efetivo_caixas": 78054.57719999999,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 78054.57719999999,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3225",
+      "demanda_referencia_caixas": 33626.84999999999,
+      "teto_efetivo_caixas": 33626.84999999999,
+      "volume_planejado_caixas": 33613.75,
+      "nao_atendida_caixas": 13.099999999991269,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3300",
+      "demanda_referencia_caixas": 22022.973184942082,
+      "teto_efetivo_caixas": 22022.973184942082,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 22022.973184942082,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3344",
+      "demanda_referencia_caixas": 71411.50000000003,
+      "teto_efetivo_caixas": 71411.50000000003,
+      "volume_planejado_caixas": 62400.0,
+      "nao_atendida_caixas": 9011.50000000003,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3421",
+      "demanda_referencia_caixas": 454592.4444444445,
+      "teto_efetivo_caixas": 454592.4444444445,
+      "volume_planejado_caixas": 400000.0,
+      "nao_atendida_caixas": 54592.444444444496,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3591",
+      "demanda_referencia_caixas": 324297.7661538461,
+      "teto_efetivo_caixas": 324297.7661538461,
+      "volume_planejado_caixas": 323522.71400000004,
+      "nao_atendida_caixas": 775.0521538460744,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3637",
+      "demanda_referencia_caixas": 2878.3009411764706,
+      "teto_efetivo_caixas": 2878.3009411764706,
+      "volume_planejado_caixas": 2000.0,
+      "nao_atendida_caixas": 878.3009411764706,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3638",
+      "demanda_referencia_caixas": 175804.4012866747,
+      "teto_efetivo_caixas": 175804.4012866747,
+      "volume_planejado_caixas": 172840.902,
+      "nao_atendida_caixas": 2963.4992866746907,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3838",
+      "demanda_referencia_caixas": 15604.583022926196,
+      "teto_efetivo_caixas": 15604.583022926196,
+      "volume_planejado_caixas": 8863.636,
+      "nao_atendida_caixas": 6740.947022926195,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "3994",
+      "demanda_referencia_caixas": 14917.523997704431,
+      "teto_efetivo_caixas": 14917.523997704431,
+      "volume_planejado_caixas": 13295.454000000002,
+      "nao_atendida_caixas": 1622.0699977044296,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4130",
+      "demanda_referencia_caixas": 12878.460000000001,
+      "teto_efetivo_caixas": 12878.460000000001,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 12878.460000000001,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4131",
+      "demanda_referencia_caixas": 50400.63213252683,
+      "teto_efetivo_caixas": 50400.63213252683,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 50400.63213252683,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4162",
+      "demanda_referencia_caixas": 16914.455390893825,
+      "teto_efetivo_caixas": 16914.455390893825,
+      "volume_planejado_caixas": 13295.454000000002,
+      "nao_atendida_caixas": 3619.0013908938236,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4419",
+      "demanda_referencia_caixas": 227.4333333333333,
+      "teto_efetivo_caixas": 227.4333333333333,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 227.4333333333333,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4427",
+      "demanda_referencia_caixas": 133095.94152674166,
+      "teto_efetivo_caixas": 133095.94152674166,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 133095.94152674166,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4523",
+      "demanda_referencia_caixas": 8235.027777777781,
+      "teto_efetivo_caixas": 8235.027777777781,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 8235.027777777781,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4533",
+      "demanda_referencia_caixas": 19677.93638888888,
+      "teto_efetivo_caixas": 19677.93638888888,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 19677.93638888888,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4534",
+      "demanda_referencia_caixas": 40000.0,
+      "teto_efetivo_caixas": 40000.0,
+      "volume_planejado_caixas": 24844.72,
+      "nao_atendida_caixas": 15155.279999999999,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4559",
+      "demanda_referencia_caixas": 19465.97230901776,
+      "teto_efetivo_caixas": 19465.97230901776,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 19465.97230901776,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4699",
+      "demanda_referencia_caixas": 7428.635416666667,
+      "teto_efetivo_caixas": 7428.635416666667,
+      "volume_planejado_caixas": 4431.818,
+      "nao_atendida_caixas": 2996.8174166666668,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4706",
+      "demanda_referencia_caixas": 49515.500000000015,
+      "teto_efetivo_caixas": 49515.500000000015,
+      "volume_planejado_caixas": 48750.0,
+      "nao_atendida_caixas": 765.5000000000146,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "481",
+      "demanda_referencia_caixas": 38136.54,
+      "teto_efetivo_caixas": 38136.54,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 38136.54,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4817",
+      "demanda_referencia_caixas": 3547.8760416666673,
+      "teto_efetivo_caixas": 3547.8760416666673,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 3547.8760416666673,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4849",
+      "demanda_referencia_caixas": 171617.8093269722,
+      "teto_efetivo_caixas": 171617.8093269722,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 171617.8093269722,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "4862",
+      "demanda_referencia_caixas": 69993.17383148511,
+      "teto_efetivo_caixas": 69993.17383148511,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 69993.17383148511,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "5118",
+      "demanda_referencia_caixas": 14726.685807291666,
+      "teto_efetivo_caixas": 14726.685807291666,
+      "volume_planejado_caixas": 9600.0,
+      "nao_atendida_caixas": 5126.685807291666,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "5198",
+      "demanda_referencia_caixas": 8553.5449075,
+      "teto_efetivo_caixas": 8553.5449075,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 8553.5449075,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "5462",
+      "demanda_referencia_caixas": 16074.020650214567,
+      "teto_efetivo_caixas": 16074.020650214567,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 16074.020650214567,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "5548",
+      "demanda_referencia_caixas": 34644.210666974315,
+      "teto_efetivo_caixas": 34644.210666974315,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 34644.210666974315,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "5928",
+      "demanda_referencia_caixas": 174999.99999999997,
+      "teto_efetivo_caixas": 174999.99999999997,
+      "volume_planejado_caixas": 90000.0,
+      "nao_atendida_caixas": 84999.99999999997,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "6833",
+      "demanda_referencia_caixas": 83330.33647058824,
+      "teto_efetivo_caixas": 83330.33647058824,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 83330.33647058824,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "6834",
+      "demanda_referencia_caixas": 52254.33828584716,
+      "teto_efetivo_caixas": 52254.33828584716,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 52254.33828584716,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "6847",
+      "demanda_referencia_caixas": 9685.684210526317,
+      "teto_efetivo_caixas": 9685.684210526317,
+      "volume_planejado_caixas": 9360.0,
+      "nao_atendida_caixas": 325.68421052631675,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "6848",
+      "demanda_referencia_caixas": 6990.716666666665,
+      "teto_efetivo_caixas": 6990.716666666665,
+      "volume_planejado_caixas": 5200.0,
+      "nao_atendida_caixas": 1790.7166666666653,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "6849",
+      "demanda_referencia_caixas": 15314.05,
+      "teto_efetivo_caixas": 15314.05,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 15314.05,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "7352",
+      "demanda_referencia_caixas": 7692.650000000003,
+      "teto_efetivo_caixas": 7692.650000000003,
+      "volume_planejado_caixas": 4431.818,
+      "nao_atendida_caixas": 3260.832000000003,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "7547",
+      "demanda_referencia_caixas": 6767.569333333333,
+      "teto_efetivo_caixas": 6767.569333333333,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 6767.569333333333,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "790",
+      "demanda_referencia_caixas": 120512.27654994237,
+      "teto_efetivo_caixas": 120512.27654994237,
+      "volume_planejado_caixas": 90000.0,
+      "nao_atendida_caixas": 30512.27654994237,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "859",
+      "demanda_referencia_caixas": 45079.623372870694,
+      "teto_efetivo_caixas": 45079.623372870694,
+      "volume_planejado_caixas": 34000.0,
+      "nao_atendida_caixas": 11079.623372870694,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "8985",
+      "demanda_referencia_caixas": 321.3865740740741,
+      "teto_efetivo_caixas": 321.3865740740741,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 321.3865740740741,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "900017",
+      "demanda_referencia_caixas": 171617.8093269722,
+      "teto_efetivo_caixas": 171617.8093269722,
+      "volume_planejado_caixas": 168409.084,
+      "nao_atendida_caixas": 3208.7253269721987,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "900025",
+      "demanda_referencia_caixas": 133095.94152674166,
+      "teto_efetivo_caixas": 133095.94152674166,
+      "volume_planejado_caixas": 132954.54,
+      "nao_atendida_caixas": 141.40152674165438,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9067",
+      "demanda_referencia_caixas": 5074.9548611111095,
+      "teto_efetivo_caixas": 5074.9548611111095,
+      "volume_planejado_caixas": 3659.25,
+      "nao_atendida_caixas": 1415.7048611111095,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9068",
+      "demanda_referencia_caixas": 7047.812499999999,
+      "teto_efetivo_caixas": 7047.812499999999,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 7047.812499999999,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9069",
+      "demanda_referencia_caixas": 27075.42583333334,
+      "teto_efetivo_caixas": 27075.42583333334,
+      "volume_planejado_caixas": 26590.908000000003,
+      "nao_atendida_caixas": 484.51783333333515,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9070",
+      "demanda_referencia_caixas": 6161.016666666667,
+      "teto_efetivo_caixas": 6161.016666666667,
+      "volume_planejado_caixas": 4181.82,
+      "nao_atendida_caixas": 1979.1966666666676,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9071",
+      "demanda_referencia_caixas": 516.6666666666669,
+      "teto_efetivo_caixas": 516.6666666666669,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 516.6666666666669,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9073",
+      "demanda_referencia_caixas": 582.2376543209874,
+      "teto_efetivo_caixas": 582.2376543209874,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 582.2376543209874,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9074",
+      "demanda_referencia_caixas": 103.22430555555555,
+      "teto_efetivo_caixas": 103.22430555555555,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 103.22430555555555,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9075",
+      "demanda_referencia_caixas": 526.5833333333336,
+      "teto_efetivo_caixas": 526.5833333333336,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 526.5833333333336,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9149",
+      "demanda_referencia_caixas": 11485.931497673699,
+      "teto_efetivo_caixas": 11485.931497673699,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 11485.931497673699,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9153",
+      "demanda_referencia_caixas": 29029.390651734207,
+      "teto_efetivo_caixas": 29029.390651734207,
+      "volume_planejado_caixas": 26590.908000000003,
+      "nao_atendida_caixas": 2438.4826517342044,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9201",
+      "demanda_referencia_caixas": 230431.7400152194,
+      "teto_efetivo_caixas": 230431.7400152194,
+      "volume_planejado_caixas": 205714.28399999999,
+      "nao_atendida_caixas": 24717.456015219417,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9206",
+      "demanda_referencia_caixas": 7560.0,
+      "teto_efetivo_caixas": 7560.0,
+      "volume_planejado_caixas": 7200.0,
+      "nao_atendida_caixas": 360.0,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "941",
+      "demanda_referencia_caixas": 99105.33333333333,
+      "teto_efetivo_caixas": 99105.33333333333,
+      "volume_planejado_caixas": 82500.0,
+      "nao_atendida_caixas": 16605.33333333333,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "942",
+      "demanda_referencia_caixas": 14810.307692307691,
+      "teto_efetivo_caixas": 14810.307692307691,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 14810.307692307691,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "942833",
+      "demanda_referencia_caixas": 49452.63020833331,
+      "teto_efetivo_caixas": 49452.63020833331,
+      "volume_planejado_caixas": 0.0,
+      "nao_atendida_caixas": 49452.63020833331,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "9739",
+      "demanda_referencia_caixas": 31188.99887901597,
+      "teto_efetivo_caixas": 31188.99887901597,
+      "volume_planejado_caixas": 31022.726000000002,
+      "nao_atendida_caixas": 166.2728790159672,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    },
+    {
+      "produto": "Lanç.27.01",
+      "demanda_referencia_caixas": 36966.583333333336,
+      "teto_efetivo_caixas": 36966.583333333336,
+      "volume_planejado_caixas": 30000.0,
+      "nao_atendida_caixas": 6966.583333333336,
+      "linhas_de_demanda": 1,
+      "bloqueado_por_linha_duplicada": false
+    }
+  ],
+  "issues": [
+    {
+      "codigo": "PRODUCT_CODE_TEXT",
+      "severidade": "info",
+      "mensagem": "Códigos de produto não numéricos preservados como texto.",
+      "detalhes": {
+        "codigos": [
+          "Lanç.27.01"
+        ]
+      }
+    },
+    {
+      "codigo": "LOT_BLANK_SUBSTITUTED",
+      "severidade": "warning",
+      "mensagem": "8 variável(is) com lote em branco; usado o lote da rota (Rotas_Abertas).",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "5548",
+            "rota": 1,
+            "substituido_por": 41500.0
+          },
+          {
+            "produto": "6833",
+            "rota": 1,
+            "substituido_por": 139000.0
+          },
+          {
+            "produto": "6834",
+            "rota": 1,
+            "substituido_por": 83500.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9149",
+            "rota": 1,
+            "substituido_por": 25000.0
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "LOT_DIVERGENT",
+      "severidade": "warning",
+      "mensagem": "110 variável(is) com lote diferente do lote da rota (mantido o lote da variável, como no V10).",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "942",
+            "rota": 26,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 27,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 31,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 32,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 33,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 4,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 5,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 6,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 22,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 23,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 24,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 10,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 11,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 12,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 16,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 17,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 18,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 28,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 29,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 30,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 34,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 35,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 36,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "941",
+            "rota": 1,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 2,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 3,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 7,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 8,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 9,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 4,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 5,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 6,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 10,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 11,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 12,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 1,
+            "lote_variavel": 27500.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 2,
+            "lote_variavel": 48000.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 3,
+            "lote_variavel": 360066.453,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 7,
+            "lote_variavel": 34285.714,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 8,
+            "lote_variavel": 96500.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 9,
+            "lote_variavel": 93658.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 13,
+            "lote_variavel": 3820.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 14,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 15,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 19,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 20,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 21,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 4,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 5,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 6,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          }
+        ],
+        "total": 110
+      }
+    },
+    {
+      "codigo": "DUP_VARIABLE",
+      "severidade": "warning",
+      "mensagem": "2 par(es) produto×rota duplicados em Volume_Consolidado.",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "9069",
+            "rota": 1,
+            "linhas": 4
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "linhas": 4
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "DUP_VARIABLE_REMOVED",
+      "severidade": "info",
+      "mensagem": "Duplicatas de variável removidas (mantida a primeira).",
+      "detalhes": {
+        "removidas": 6
+      }
+    },
+    {
+      "codigo": "DUP_DEMAND_ROW",
+      "severidade": "warning",
+      "mensagem": "2 produto(s) com mais de uma linha de demanda (16 linhas). No V10 a restrição é POR LINHA: o teto efetivo é o MÍNIMO das linhas.",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "9069",
+            "linhas": [
+              27075.42583333334,
+              27075.42583333334,
+              27075.42583333334,
+              27075.42583333334,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "produto": "9074",
+            "linhas": [
+              103.22430555555555,
+              103.22430555555555,
+              103.22430555555555,
+              103.22430555555555,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "DEMAND_BLOCKED_BY_ZERO_ROW",
+      "severidade": "warning",
+      "mensagem": "2 produto(s) têm produção bloqueada por uma linha duplicada de demanda 0 (demanda 'perdida': 27,179 caixas).",
+      "detalhes": {
+        "produtos": [
+          "9069",
+          "9074"
+        ],
+        "demanda_caixas": 27178.650138888894
+      }
+    },
+    {
+      "codigo": "DUP_DEMAND_MERGED",
+      "severidade": "info",
+      "mensagem": "Demanda consolidada em 1 linha por produto (a linha que carrega a demanda; premissa a validar).",
+      "detalhes": {
+        "produtos": [
+          "9069",
+          "9074"
+        ]
+      }
+    },
+    {
+      "codigo": "EQUIPMENT_NO_CAPACITY",
+      "severidade": "warning",
+      "mensagem": "2 equipamento(s) sem capacidade (OEE 0 ou sem turno): rotas por eles ficam sem produção.",
+      "detalhes": {
+        "equipamentos": [
+          "ENCARTUCHADEIRA ECO 60",
+          "ENCARTUCHADEIRA ATIPACK CSV CEFA"
+        ],
+        "usados_em_rotas": [
+          "ENCARTUCHADEIRA ATIPACK CSV CEFA",
+          "ENCARTUCHADEIRA ECO 60"
+        ]
+      }
+    },
+    {
+      "codigo": "ROUTE_SINGLE_STAGE",
+      "severidade": "info",
+      "mensagem": "25 rota(s) com UMA única etapa (16 produto(s)). Pode ser escopo parcial legítimo ou rota incompleta: validar com a equipe (nada foi alterado).",
+      "detalhes": {
+        "produtos": [
+          "1859",
+          "2174",
+          "2743",
+          "2888",
+          "3300",
+          "4131",
+          "4419",
+          "4427",
+          "4533",
+          "4534",
+          "4699",
+          "481",
+          "4849",
+          "900017",
+          "900025",
+          "Lanç.27.01"
+        ]
+      }
+    }
+  ],
+  "alerts": [
+    "Resolvido com gap relativo de 0.10%: solução ótima dentro dessa tolerância (prova de otimalidade exata não exigida).",
+    "1 equipamento(s) passam de 100% quando o setup é arredondado (regra da aba Rotas): a aproximação fracionária subestima a carga."
+  ],
+  "explanation": {
+    "objetivo": "units",
+    "rotas_escolhidas": {
+      "941": [
+        {
+          "rota": 11,
+          "lotes": 3,
+          "volume_caixas": 82500.0,
+          "equipamentos": [
+            "COMPRESSORA KILLIAN CEF",
+            "ENCARTUCHADEIRA VERTOPAC CEF",
+            "ESTUFA HOGNER CEF 05",
+            "PESAGEM CEF"
+          ]
+        }
+      ],
+      "4706": [
+        {
+          "rota": 15,
+          "lotes": 6,
+          "volume_caixas": 48750.0,
+          "equipamentos": [
+            "COMPRESSORA KILLIAN CEF",
+            "EMBLISTADEIRA BLISTERFLEX CEF",
+            "ESTUFA HOGNER CEF 03",
+            "PESAGEM CEF"
+          ]
+        }
+      ],
+      "3421": [
+        {
+          "rota": 5,
+          "lotes": 4,
+          "volume_caixas": 400000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA CPR - CEFA",
+            "ESTUFA HOGNER CEF 04",
+            "PESAGEM CEF BOX 01 PREDIO LIQ"
+          ]
+        }
+      ],
+      "3019": [
+        {
+          "rota": 6,
+          "lotes": 2,
+          "volume_caixas": 55000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA VERTOPAC CEF",
+            "PESAGEM CEF BOX 01 PREDIO LIQ"
+          ]
+        }
+      ],
+      "9201": [
+        {
+          "rota": 1,
+          "lotes": 6,
+          "volume_caixas": 205714.28399999999,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 PEN",
+            "ENCARTUCHADEIRA VERTOPACK PEN",
+            "PESAGEM PEN"
+          ]
+        }
+      ],
+      "2150": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 3820.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "5928": [
+        {
+          "rota": 1,
+          "lotes": 2,
+          "volume_caixas": 90000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "Lanç.27.01": [
+        {
+          "rota": 1,
+          "lotes": 3,
+          "volume_caixas": 30000.0,
+          "equipamentos": [
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "1876": [
+        {
+          "rota": 1,
+          "lotes": 3,
+          "volume_caixas": 28800.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 PEN",
+            "ENCARTUCHADEIRA VERTOPACK PEN",
+            "PESAGEM PEN BOX 01 PREDIO LIQ"
+          ]
+        }
+      ],
+      "5118": [
+        {
+          "rota": 2,
+          "lotes": 1,
+          "volume_caixas": 9600.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 PEN",
+            "ENCARTUCHADEIRA VERTOPACK PEN",
+            "PESAGEM PEN"
+          ]
+        }
+      ],
+      "165": [
+        {
+          "rota": 1,
+          "lotes": 12,
+          "volume_caixas": 576000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "3344": [
+        {
+          "rota": 1,
+          "lotes": 6,
+          "volume_caixas": 62400.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 01 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "9206": [
+        {
+          "rota": 2,
+          "lotes": 5,
+          "volume_caixas": 7200.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 PEN",
+            "ENCARTUCHADEIRA VERTOPACK PEN",
+            "PESAGEM PEN"
+          ]
+        }
+      ],
+      "6847": [
+        {
+          "rota": 2,
+          "lotes": 9,
+          "volume_caixas": 9360.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 02 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "4534": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 24844.72,
+          "equipamentos": [
+            "ENCARTUCHADEIRA VERTOPACK PEN"
+          ]
+        }
+      ],
+      "6848": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 5200.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BPF5 01 - INJ",
+            "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "1419": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 1490.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 01 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "790": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 90000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L1",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "859": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 34000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "1441": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 126000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L1",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "2666": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 191000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "2145": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 1000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L2",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "2228": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 73000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L2",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "9070": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 4181.82,
+          "equipamentos": [
+            "EMBLISTADEIRA BPF5 01 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "2965": [
+        {
+          "rota": 1,
+          "lotes": 74,
+          "volume_caixas": 38480.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "2743": [
+        {
+          "rota": 1,
+          "lotes": 3,
+          "volume_caixas": 219000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L2"
+          ]
+        }
+      ],
+      "2751": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 41500.0,
+          "equipamentos": [
+            "PESAGEM LIQ BOX 01",
+            "VERTOPAC WADA"
+          ]
+        }
+      ],
+      "3637": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 2000.0,
+          "equipamentos": [
+            "EMBLISTADEIRA BPF5 01 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "2766": [
+        {
+          "rota": 1,
+          "lotes": 45,
+          "volume_caixas": 90000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L2",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "2767": [
+        {
+          "rota": 1,
+          "lotes": 22,
+          "volume_caixas": 44000.0,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L2",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "2886": [
+        {
+          "rota": 2,
+          "lotes": 31,
+          "volume_caixas": 129636.41999999998,
+          "equipamentos": [
+            "ENCARTUCHADEIRA VERTOPAC CEF",
+            "PESAGEM CEF BOX 01 PREDIO LIQ"
+          ]
+        }
+      ],
+      "3225": [
+        {
+          "rota": 3,
+          "lotes": 40,
+          "volume_caixas": 20800.0,
+          "equipamentos": [
+            "COMPRESSORA KILLIAN CEF",
+            "EMBLISTADEIRA BLISTERFLEX CEF",
+            "ESTUFA HOGNER CEF 04",
+            "PESAGEM CEF BOX 01 PREDIO LIQ"
+          ]
+        },
+        {
+          "rota": 6,
+          "lotes": 1,
+          "volume_caixas": 1836.0,
+          "equipamentos": [
+            "COMPRESSORA KILLIAN CEF",
+            "ESTUFA HOGNER CEF 05",
+            "FABRIMA BP5-CEFA",
+            "PESAGEM CEF BOX 01 PREDIO LIQ"
+          ]
+        },
+        {
+          "rota": 16,
+          "lotes": 3,
+          "volume_caixas": 10977.75,
+          "equipamentos": [
+            "COMPRESSORA KILLIAN CEF",
+            "EMBLISTADEIRA BLISTERFLEX CEF",
+            "ESTUFA HOGNER CEF 05",
+            "PESAGEM CEF"
+          ]
+        }
+      ],
+      "9067": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 3659.25,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 01 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "3591": [
+        {
+          "rota": 1,
+          "lotes": 73,
+          "volume_caixas": 323522.71400000004,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L1",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "3838": [
+        {
+          "rota": 1,
+          "lotes": 2,
+          "volume_caixas": 8863.636,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "900017": [
+        {
+          "rota": 1,
+          "lotes": 38,
+          "volume_caixas": 168409.084,
+          "equipamentos": [
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "900025": [
+        {
+          "rota": 5,
+          "lotes": 30,
+          "volume_caixas": 132954.54,
+          "equipamentos": [
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "9069": [
+        {
+          "rota": 1,
+          "lotes": 6,
+          "volume_caixas": 26590.908000000003,
+          "equipamentos": [
+            "EMBLISTADEIRA BPF5 01 - INJ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "3638": [
+        {
+          "rota": 1,
+          "lotes": 39,
+          "volume_caixas": 172840.902,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L1",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "3994": [
+        {
+          "rota": 1,
+          "lotes": 3,
+          "volume_caixas": 13295.454000000002,
+          "equipamentos": [
+            "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "9153": [
+        {
+          "rota": 1,
+          "lotes": 6,
+          "volume_caixas": 26590.908000000003,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94LIQ L2",
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "4162": [
+        {
+          "rota": 1,
+          "lotes": 3,
+          "volume_caixas": 13295.454000000002,
+          "equipamentos": [
+            "PESAGEM LIQ BOX 01",
+            "VERTOPAC WADA"
+          ]
+        }
+      ],
+      "7352": [
+        {
+          "rota": 4,
+          "lotes": 1,
+          "volume_caixas": 4431.818,
+          "equipamentos": [
+            "EMBLISTADEIRA BP5 02 - INJ",
+            "ENCARTUCHADEIRA VERTOPAC 2 LIQ",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "4699": [
+        {
+          "rota": 1,
+          "lotes": 1,
+          "volume_caixas": 4431.818,
+          "equipamentos": [
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "9739": [
+        {
+          "rota": 1,
+          "lotes": 7,
+          "volume_caixas": 31022.726000000002,
+          "equipamentos": [
+            "ENCARTUCHADEIRA IMA A-94 COL",
+            "PESAGEM INJ BOX 01"
+          ]
+        }
+      ],
+      "1857": [
+        {
+          "rota": 1,
+          "lotes": 13,
+          "volume_caixas": 57613.634000000005,
+          "equipamentos": [
+            "PESAGEM LIQ BOX 01",
+            "VERTOPAC WADA"
+          ]
+        }
+      ],
+      "1859": [
+        {
+          "rota": 2,
+          "lotes": 6,
+          "volume_caixas": 26590.908000000003,
+          "equipamentos": [
+            "PESAGEM LIQ BOX 01"
+          ]
+        }
+      ],
+      "1858": [
+        {
+          "rota": 1,
+          "lotes": 15,
+          "volume_caixas": 66477.27,
+          "equipamentos": [
+            "PESAGEM LIQ BOX 01",
+            "VERTOPAC WADA"
+          ]
+        }
+      ]
+    },
+    "restricoes_ativas": [
+      {
+        "tipo": "capacidade",
+        "equipamento": "ENCARTUCHADEIRA IMA A-94 COL",
+        "uso": 337.0571476023627,
+        "limite_h": 337.0603166666666
+      }
+    ],
+    "gargalos": [
+      {
+        "equipamento": "ENCARTUCHADEIRA IMA A-94 COL",
+        "utilizacao": 1.0
+      },
+      {
+        "equipamento": "EMBLISTADEIRA BP5 PEN",
+        "utilizacao": 0.9001
+      },
+      {
+        "equipamento": "EMBLISTADEIRA BLISTERFLEX CEF",
+        "utilizacao": 0.7595
+      },
+      {
+        "equipamento": "ENCARTUCHADEIRA VERTOPACK PEN",
+        "utilizacao": 0.665
+      },
+      {
+        "equipamento": "PESAGEM LIQ BOX 01",
+        "utilizacao": 0.5575
+      },
+      {
+        "equipamento": "COMPRESSORA KILLIAN CEF",
+        "utilizacao": 0.5117
+      },
+      {
+        "equipamento": "ESTUFA HOGNER CEF 04",
+        "utilizacao": 0.5001
+      },
+      {
+        "equipamento": "ENCARTUCHADEIRA IMA A-94LIQ L2",
+        "utilizacao": 0.3548
+      },
+      {
+        "equipamento": "EMBLISTADEIRA BPF5 01 - INJ",
+        "utilizacao": 0.3486
+      },
+      {
+        "equipamento": "ENCARTUCHADEIRA IMA A-94LIQ L1",
+        "utilizacao": 0.3393
+      },
+      {
+        "equipamento": "PESAGEM CEF BOX 01 PREDIO LIQ",
+        "utilizacao": 0.336
+      },
+      {
+        "equipamento": "ESTUFA HOGNER CEF 05",
+        "utilizacao": 0.2454
+      }
+    ],
+    "rotas_descartadas": [
+      {
+        "produto": "941",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 3,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 7,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 8,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 9,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 5,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 6,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 10,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "941",
+        "rota": 12,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 3,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 7,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 8,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 9,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 13,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 14,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 19,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 20,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 21,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 5,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 6,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 22,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 23,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 24,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 10,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 11,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 12,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 16,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 17,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4706",
+        "rota": 18,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 3,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 7,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 8,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 9,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 13,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 14,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 15,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 6,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 10,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 11,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 12,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3421",
+        "rota": 16,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3019",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3019",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3019",
+        "rota": 3,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3019",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3019",
+        "rota": 5,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "Lanç.27.01",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "1876",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "5118",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "9206",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "6847",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "9070",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "2886",
+        "rota": 1,
+        "motivo": "usa equipamento sem capacidade (OEE 0 ou sem turno)"
+      },
+      {
+        "produto": "2886",
+        "rota": 3,
+        "motivo": "usa equipamento sem capacidade (OEE 0 ou sem turno)"
+      },
+      {
+        "produto": "2886",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 7,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 8,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 9,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 13,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 14,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 15,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 5,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 10,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 11,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "3225",
+        "rota": 12,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "900025",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "900025",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "900025",
+        "rota": 3,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "900025",
+        "rota": 4,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "900025",
+        "rota": 6,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "7352",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "7352",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "7352",
+        "rota": 3,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "4699",
+        "rota": 2,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      },
+      {
+        "produto": "1859",
+        "rota": 1,
+        "motivo": "não selecionada: o solver preferiu outra combinação de rotas para o objetivo (sem restrição ativa específica da rota)"
+      }
+    ],
+    "total_rotas_descartadas": 86
+  },
+  "validation": {
+    "violacoes_do_modelo": [],
+    "ok": true,
+    "verificacao_roundup_aba_rotas": {
+      "descricao": "Reavaliação da mesma solução com a regra ROUNDUP da aba Rotas. Informativo: mostra o limite da aproximação fracionária do V10.",
+      "equipamentos_acima_de_100pct": [
+        {
+          "equipamento": "ENCARTUCHADEIRA IMA A-94 COL",
+          "horas_roundup": 384.70918782051285,
+          "capacidade_h": 337.0603166666666,
+          "carga": 1.141366007203299
+        }
+      ]
+    }
+  },
+  "timeline": {},
+  "iterations": [],
+  "flow": {},
+  "quantities": {},
+  "materials": {
+    "estado": "PENDENTE_DADOS",
+    "motivo": "Sem lista técnica (consumo de materiais por produto): restrição de materiais desabilitada. Nenhum consumo foi inventado.",
+    "max_produzivel": {},
+    "riscos": [],
+    "fontes": {}
+  },
+  "monitor": {
+    "estado": "nao_configurado",
+    "mensagem": "Sem monitorador: planejamento segue com dados cadastrados/importados."
+  },
+  "oee_reference": "V10: OEE e Tempo Efetivo salvos na tabela Equipamentos__2 (OEE sobre o TEMPO disponível, uma única vez)."
+}

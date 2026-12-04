@@ -1,0 +1,14 @@
+{% extends "planning/base.html" %}{% block title %}Rotas por produto · OptiPlan{% endblock %}
+{% block content %}
+<h2>Visualizador de rotas</h2><p class="muted">Selecione um produto para visualizar a sequência de operações e os equipamentos utilizados.</p>
+<div class="panel"><form method="get"><label for="product"><b>Produto</b></label>
+<select id="product" name="product" onchange="this.form.submit()">{% for p in products %}<option value="{{ p.pk }}" {% if product.pk == p.pk %}selected{% endif %}>{{ p.official_code }} — {{ p.name }}</option>{% endfor %}</select></form>
+{% if product %}<h3>{{ product.official_code }} — {{ product.name }}</h3><p class="muted">Família: {{ product.family|default:"Não informada" }}</p>
+{% for route in routes %}<h4>{{ route.name }} <span class="pill">{{ route.steps.count }} etapas</span></h4>
+<div class="route">{% for step in route.steps.all %}{% if not forloop.first %}<div class="arrow">→</div>{% endif %}
+<div class="step"><span class="pill">Etapa {{ step.sequence }}</span><h4>{{ step.stage }}</h4><b>{{ step.equipment.name }}</b>
+<p class="muted">Velocidade: {% if step.speed_units_hour %}{{ step.speed_units_hour|floatformat:2 }} un/h{% else %}Não cadastrada{% endif %}</p>
+<p class="muted">Lote padrão: {{ step.standard_batch|default:"Não cadastrado" }}</p></div>{% endfor %}</div>
+{% empty %}<p class="warning">Este produto ainda não possui rota ativa.</p>{% endfor %}
+{% else %}<p>Nenhum produto cadastrado.</p>{% endif %}</div>
+{% endblock %}

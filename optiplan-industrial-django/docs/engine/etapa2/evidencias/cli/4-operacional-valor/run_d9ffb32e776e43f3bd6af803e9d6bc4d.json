@@ -1,0 +1,628 @@
+{
+  "schema_version": "1.0",
+  "engine_version": "0.1.0",
+  "run_id": "d9ffb32e776e43f3bd6af803e9d6bc4d",
+  "created_at": "2026-11-30T10:48:47.884833+00:00",
+  "status": "blocked",
+  "mode": "operational",
+  "objective": "value",
+  "data_policy": "normalized",
+  "message": "Estratégia de VALOR bloqueada: a unidade do preço (por caixa ou por unidade) NÃO foi confirmada. Informe price_unit='per_box' ou 'per_unit' no pedido depois de validar com a equipe. A estratégia de UNIDADES não depende disso e continua disponível.",
+  "reference_label": "",
+  "request": {
+    "mode": "operational",
+    "xlsm_path": "/home/claude/audit/v10.xlsm",
+    "data_policy": "as_is",
+    "objective": "value",
+    "solver": "cbc",
+    "price_unit": "unconfirmed",
+    "campaign_days": null,
+    "campaign_validated": false,
+    "roles": {},
+    "initial_codes": {},
+    "assume_initial_setup": true,
+    "max_iterations": 6,
+    "time_limit_s": 60.0,
+    "rel_gap": null,
+    "user": "",
+    "scenario_id": "",
+    "schema_version": "1.0",
+    "tem_monitor": false,
+    "tem_bom": false
+  },
+  "input_fingerprint": "63fbe6b7589b8a48354ce4444e844d38000cd37cd1011abb842a5799abb3b85d",
+  "data_source": {
+    "origem": "/home/claude/audit/v10.xlsm",
+    "contagens": {
+      "produtos": 92,
+      "rotas": 222,
+      "variaveis": 228,
+      "linhas_de_etapa": 628,
+      "equipamentos": 28,
+      "linhas_de_demanda": 106
+    },
+    "tabelas": {
+      "rotas_abertas": {
+        "aba": "Simulação",
+        "tabela": "Rotas_Abertas",
+        "linhas": 628
+      },
+      "volume_consolidado": {
+        "aba": "Simulação",
+        "tabela": "Volume_Consolidado",
+        "linhas": 228
+      },
+      "volume_exclusivo": {
+        "aba": "Simulação",
+        "tabela": "Volume_Exclusivo",
+        "linhas": 106
+      },
+      "equipamentos_sim": {
+        "aba": "Simulação",
+        "tabela": "Equipamentos__2",
+        "linhas": 28
+      },
+      "equipamentos_cad": {
+        "aba": "Equipamentos",
+        "tabela": "Tabela212",
+        "linhas": 61
+      },
+      "cal_turnos": {
+        "aba": "Calendário",
+        "tabela": "Tabela111",
+        "linhas": 7
+      },
+      "cal_excecoes": {
+        "aba": "Calendário",
+        "tabela": "Tabela7",
+        "linhas": 4
+      },
+      "cal_feriados": {
+        "aba": "Calendário",
+        "tabela": "Tabela14",
+        "linhas": 15
+      },
+      "cal_cenarios": {
+        "aba": "Calendário",
+        "tabela": "Tabela16",
+        "linhas": 12
+      }
+    },
+    "cenario": "Fevereiro"
+  },
+  "solver": {},
+  "runtime_s": 16.888864278793335,
+  "objective_value": null,
+  "totals": {},
+  "plan": [],
+  "equipment_load": [],
+  "demand_coverage": [],
+  "issues": [
+    {
+      "codigo": "PRODUCT_CODE_TEXT",
+      "severidade": "info",
+      "mensagem": "Códigos de produto não numéricos preservados como texto.",
+      "detalhes": {
+        "codigos": [
+          "Lanç.27.01"
+        ]
+      }
+    },
+    {
+      "codigo": "LOT_BLANK_SUBSTITUTED",
+      "severidade": "warning",
+      "mensagem": "8 variável(is) com lote em branco; usado o lote da rota (Rotas_Abertas).",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "5548",
+            "rota": 1,
+            "substituido_por": 41500.0
+          },
+          {
+            "produto": "6833",
+            "rota": 1,
+            "substituido_por": 139000.0
+          },
+          {
+            "produto": "6834",
+            "rota": 1,
+            "substituido_por": 83500.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "substituido_por": 1100.0
+          },
+          {
+            "produto": "9149",
+            "rota": 1,
+            "substituido_por": 25000.0
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "LOT_DIVERGENT",
+      "severidade": "warning",
+      "mensagem": "110 variável(is) com lote diferente do lote da rota (mantido o lote da variável, como no V10).",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "942",
+            "rota": 26,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 27,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 31,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 32,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 33,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 4,
+            "lote_variavel": 125000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 5,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 6,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 22,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 23,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 24,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 10,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 11,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 12,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 16,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 17,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 18,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 28,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 29,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 30,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 34,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 35,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "942",
+            "rota": 36,
+            "lote_variavel": 100000.0,
+            "lote_rota": 25000.0
+          },
+          {
+            "produto": "941",
+            "rota": 1,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 2,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 3,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 7,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 8,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 9,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 4,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 5,
+            "lote_variavel": 100000.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 6,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 10,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 11,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "941",
+            "rota": 12,
+            "lote_variavel": 27500.0,
+            "lote_rota": 125000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 1,
+            "lote_variavel": 27500.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 2,
+            "lote_variavel": 48000.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 3,
+            "lote_variavel": 360066.453,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 7,
+            "lote_variavel": 34285.714,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 8,
+            "lote_variavel": 96500.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 9,
+            "lote_variavel": 93658.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 13,
+            "lote_variavel": 3820.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 14,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 15,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 19,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 20,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 21,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 4,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 5,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          },
+          {
+            "produto": "4706",
+            "rota": 6,
+            "lote_variavel": 8125.0,
+            "lote_rota": 100000.0
+          }
+        ],
+        "total": 110
+      }
+    },
+    {
+      "codigo": "DUP_VARIABLE",
+      "severidade": "warning",
+      "mensagem": "2 par(es) produto×rota duplicados em Volume_Consolidado.",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "9069",
+            "rota": 1,
+            "linhas": 4
+          },
+          {
+            "produto": "9074",
+            "rota": 1,
+            "linhas": 4
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "DUP_VARIABLE_REMOVED",
+      "severidade": "info",
+      "mensagem": "Duplicatas de variável removidas (mantida a primeira).",
+      "detalhes": {
+        "removidas": 6
+      }
+    },
+    {
+      "codigo": "DUP_DEMAND_ROW",
+      "severidade": "warning",
+      "mensagem": "2 produto(s) com mais de uma linha de demanda (16 linhas). No V10 a restrição é POR LINHA: o teto efetivo é o MÍNIMO das linhas.",
+      "detalhes": {
+        "itens": [
+          {
+            "produto": "9069",
+            "linhas": [
+              27075.42583333334,
+              27075.42583333334,
+              27075.42583333334,
+              27075.42583333334,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "produto": "9074",
+            "linhas": [
+              103.22430555555555,
+              103.22430555555555,
+              103.22430555555555,
+              103.22430555555555,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "codigo": "DEMAND_BLOCKED_BY_ZERO_ROW",
+      "severidade": "warning",
+      "mensagem": "2 produto(s) têm produção bloqueada por uma linha duplicada de demanda 0 (demanda 'perdida': 27,179 caixas).",
+      "detalhes": {
+        "produtos": [
+          "9069",
+          "9074"
+        ],
+        "demanda_caixas": 27178.650138888894
+      }
+    },
+    {
+      "codigo": "DUP_DEMAND_MERGED",
+      "severidade": "info",
+      "mensagem": "Demanda consolidada em 1 linha por produto (a linha que carrega a demanda; premissa a validar).",
+      "detalhes": {
+        "produtos": [
+          "9069",
+          "9074"
+        ]
+      }
+    },
+    {
+      "codigo": "EQUIPMENT_NO_CAPACITY",
+      "severidade": "warning",
+      "mensagem": "2 equipamento(s) sem capacidade (OEE 0 ou sem turno): rotas por eles ficam sem produção.",
+      "detalhes": {
+        "equipamentos": [
+          "ENCARTUCHADEIRA ECO 60",
+          "ENCARTUCHADEIRA ATIPACK CSV CEFA"
+        ],
+        "usados_em_rotas": [
+          "ENCARTUCHADEIRA ATIPACK CSV CEFA",
+          "ENCARTUCHADEIRA ECO 60"
+        ]
+      }
+    },
+    {
+      "codigo": "ROUTE_SINGLE_STAGE",
+      "severidade": "info",
+      "mensagem": "25 rota(s) com UMA única etapa (16 produto(s)). Pode ser escopo parcial legítimo ou rota incompleta: validar com a equipe (nada foi alterado).",
+      "detalhes": {
+        "produtos": [
+          "1859",
+          "2174",
+          "2743",
+          "2888",
+          "3300",
+          "4131",
+          "4419",
+          "4427",
+          "4533",
+          "4534",
+          "4699",
+          "481",
+          "4849",
+          "900017",
+          "900025",
+          "Lanç.27.01"
+        ]
+      }
+    }
+  ],
+  "alerts": [
+    "Campanha de validação NÃO ativada: duração não configurada/validada. Nenhum prazo foi assumido.",
+    "Encartuchadeira de referência NÃO mapeada: quantidade final por encartuchadeira e perda (envase - encartuchado) não calculadas.",
+    "Demanda herdada do V10 (líquida de WIP); demanda integral de produto acabado exige o dado bruto (pendente).",
+    "'Troca de lote' (mesmo código) do V10 não é aplicada no modo operacional: regra operacional ainda não definida.",
+    "Código inicial dos equipamentos desconhecido: um setup inicial é contabilizado por equipamento (conservador)."
+  ],
+  "explanation": {},
+  "validation": {},
+  "timeline": {},
+  "iterations": [],
+  "flow": {
+    "buffer": 0.0,
+    "estimado": false,
+    "motivo": "sem série de produção e/ou consumo: buffer considerado zero"
+  },
+  "quantities": {
+    "referencia_final_mapeada": false,
+    "aviso": "A quantidade final será a registrada pela encartuchadeira; a diferença para o envase será classificada como perda, preservando as quantidades intermediárias."
+  },
+  "materials": {
+    "estado": "PENDENTE_DADOS",
+    "motivo": "Sem lista técnica (consumo de materiais por produto): restrição de materiais desabilitada. Nenhum consumo foi inventado.",
+    "max_produzivel": {},
+    "riscos": [],
+    "fontes": {}
+  },
+  "monitor": {
+    "estado": "nao_configurado",
+    "mensagem": "Sem monitorador: planejamento segue com dados cadastrados/importados."
+  },
+  "oee_reference": "Operacional: OEE do cadastro V10 aplicado SOMENTE ao tempo produtivo (velocidade x OEE); setup em tempo de relógio, sem OEE."
+}

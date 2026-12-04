@@ -1,0 +1,6 @@
+pip install (venv novo): exit_code=0 duracao_s=23.0
+Python 3.12.3
+optiplan_engine 0.1.0 | django carregado pelo motor: False
+Ran 98 tests in 0.229s
+
+OK (skipped=3)

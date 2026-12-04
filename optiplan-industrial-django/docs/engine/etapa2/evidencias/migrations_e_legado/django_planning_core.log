@@ -1,0 +1,105 @@
+Found 42 test(s).
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Operations to perform:
+  Synchronize unmigrated apps: core, django_filters, drf_spectacular, messages, rest_framework, staticfiles
+  Apply all migrations: admin, auth, contenttypes, planning, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying planning.0001_initial... OK
+  Applying planning.0002_repair_missing_oee_tables... OK
+  Applying planning.0003_purchaseorder_capacityoverride_inventoryitem_and_more... OK
+  Applying sessions.0001_initial... OK
+System check identified no issues (0 silenced).
+test_demand_can_be_registered (planning.tests.DomainModelTests.test_demand_can_be_registered) ... ok
+test_oee_selection_is_missing_when_no_record (planning.tests.DomainModelTests.test_oee_selection_is_missing_when_no_record) ... ok
+test_oee_selection_returns_cogtive (planning.tests.DomainModelTests.test_oee_selection_returns_cogtive) ... ok
+test_dated_record_wins_over_undated_record (planning.tests.SelectedOEEOrderingTests.test_dated_record_wins_over_undated_record) ... ok
+test_most_recent_dated_record_wins (planning.tests.SelectedOEEOrderingTests.test_most_recent_dated_record_wins) ... ok
+test_only_undated_records_still_selected (planning.tests.SelectedOEEOrderingTests.test_only_undated_records_still_selected) ... ok
+test_query_orders_nulls_last_explicitly (planning.tests.SelectedOEEOrderingTests.test_query_orders_nulls_last_explicitly) ... ok
+test_end_before_start_is_rejected_by_api (core.tests.test_api.ModelCleanInApiTests.test_end_before_start_is_rejected_by_api) ... 2026-11-30 07:47:26,017 WARNING django.request: Bad Request: /api/downtimes/
+ok
+test_many_to_many_fields_still_work (core.tests.test_api.ModelCleanInApiTests.test_many_to_many_fields_still_work) ... ok
+test_partial_update_that_breaks_rule_is_rejected (core.tests.test_api.ModelCleanInApiTests.test_partial_update_that_breaks_rule_is_rejected) ... 2026-11-30 07:47:26,740 WARNING django.request: Bad Request: /api/downtimes/1/
+ok
+test_partial_update_that_keeps_rule_is_accepted (core.tests.test_api.ModelCleanInApiTests.test_partial_update_that_keeps_rule_is_accepted) ... ok
+test_valid_downtime_is_accepted (core.tests.test_api.ModelCleanInApiTests.test_valid_downtime_is_accepted) ... ok
+test_schema_and_docs_available_to_authenticated_users (core.tests.test_api.OpenApiTests.test_schema_and_docs_available_to_authenticated_users) ... ok
+test_counts_reflect_real_data (core.tests.test_api.OverviewTests.test_counts_reflect_real_data) ... ok
+test_empty_database_returns_zeros_and_no_invented_data (core.tests.test_api.OverviewTests.test_empty_database_returns_zeros_and_no_invented_data) ... ok
+test_default_page_size_is_50 (core.tests.test_api.PaginationTests.test_default_page_size_is_50) ... ok
+test_page_size_param_and_cap (core.tests.test_api.PaginationTests.test_page_size_param_and_cap) ... ok
+test_second_page (core.tests.test_api.PaginationTests.test_second_page) ... ok
+test_crud_still_works (core.tests.test_api.PreservedEndpointsTests.test_crud_still_works) ... ok
+test_every_existing_endpoint_still_answers (core.tests.test_api.PreservedEndpointsTests.test_every_existing_endpoint_still_answers) ... ok
+test_execute_endpoint_still_runs_engine (core.tests.test_api.PreservedEndpointsTests.test_execute_endpoint_still_runs_engine) ... ok
+test_admin_login_page_is_available (core.tests.test_auth.AdminAndHtmlViewsTests.test_admin_login_page_is_available) ... ok
+test_admin_works_for_superuser (core.tests.test_auth.AdminAndHtmlViewsTests.test_admin_works_for_superuser) ... ok
+test_html_login_page_and_login_flow (core.tests.test_auth.AdminAndHtmlViewsTests.test_html_login_page_and_login_flow) ... ok
+test_html_logout_requires_post (core.tests.test_auth.AdminAndHtmlViewsTests.test_html_logout_requires_post) ... 2026-11-30 07:47:34,384 WARNING django.request: Method Not Allowed (GET): /logout/
+ok
+test_html_views_redirect_anonymous_to_login (core.tests.test_auth.AdminAndHtmlViewsTests.test_html_views_redirect_anonymous_to_login) ... ok
+test_html_views_work_for_non_staff_user (core.tests.test_auth.AdminAndHtmlViewsTests.test_html_views_work_for_non_staff_user) ... ok
+test_anonymous_cannot_execute_optimization (core.tests.test_auth.AnonymousAccessTests.test_anonymous_cannot_execute_optimization) ... 2026-11-30 07:47:36,146 WARNING django.request: Unauthorized: /api/optimization-runs/1/execute/
+ok
+test_api_requires_authentication (core.tests.test_auth.AnonymousAccessTests.test_api_requires_authentication) ... 2026-11-30 07:47:36,148 WARNING django.request: Unauthorized: /api/products/
+2026-11-30 07:47:36,148 WARNING django.request: Unauthorized: /api/equipment/
+2026-11-30 07:47:36,149 WARNING django.request: Unauthorized: /api/oee/
+2026-11-30 07:47:36,149 WARNING django.request: Unauthorized: /api/demand/
+2026-11-30 07:47:36,150 WARNING django.request: Unauthorized: /api/inventory/
+2026-11-30 07:47:36,150 WARNING django.request: Unauthorized: /api/optimization-runs/
+2026-11-30 07:47:36,152 WARNING django.request: Unauthorized: /api/overview/
+2026-11-30 07:47:36,153 WARNING django.request: Unauthorized: /api/auth/me/
+2026-11-30 07:47:36,153 WARNING django.request: Unauthorized: /api/schema/
+ok
+test_csrf_endpoint_is_public_and_sets_cookie (core.tests.test_auth.AnonymousAccessTests.test_csrf_endpoint_is_public_and_sets_cookie) ... ok
+test_write_with_session_and_csrf_works (core.tests.test_auth.CsrfOnWritesTests.test_write_with_session_and_csrf_works) ... ok
+test_write_with_session_but_without_csrf_is_rejected (core.tests.test_auth.CsrfOnWritesTests.test_write_with_session_but_without_csrf_is_rejected) ... 2026-11-30 07:47:37,333 WARNING django.request: Forbidden: /api/products/
+ok
+test_inactive_user_cannot_login (core.tests.test_auth.LoginLogoutTests.test_inactive_user_cannot_login) ... 2026-11-30 07:47:37,913 WARNING django.request: Bad Request: /api/auth/login/
+ok
+test_login_attempts_are_rate_limited (core.tests.test_auth.LoginLogoutTests.test_login_attempts_are_rate_limited) ... 2026-11-30 07:47:38,635 WARNING django.request: Bad Request: /api/auth/login/
+2026-11-30 07:47:38,988 WARNING django.request: Bad Request: /api/auth/login/
+2026-11-30 07:47:39,351 WARNING django.request: Bad Request: /api/auth/login/
+2026-11-30 07:47:39,352 WARNING django.request: Too Many Requests: /api/auth/login/
+2026-11-30 07:47:39,353 WARNING django.request: Too Many Requests: /api/auth/login/
+ok
+test_login_requires_both_fields (core.tests.test_auth.LoginLogoutTests.test_login_requires_both_fields) ... 2026-11-30 07:47:39,724 WARNING django.request: Bad Request: /api/auth/login/
+ok
+test_login_success_then_me_then_logout (core.tests.test_auth.LoginLogoutTests.test_login_success_then_me_then_logout) ... 2026-11-30 07:47:40,484 WARNING django.request: Unauthorized: /api/auth/me/
+ok
+test_login_without_csrf_token_is_rejected (core.tests.test_auth.LoginLogoutTests.test_login_without_csrf_token_is_rejected) ... 2026-11-30 07:47:40,836 WARNING django.security.csrf: Forbidden (CSRF cookie not set.): /api/auth/login/
+ok
+test_wrong_password_and_unknown_user_get_same_generic_message (core.tests.test_auth.LoginLogoutTests.test_wrong_password_and_unknown_user_get_same_generic_message) ... 2026-11-30 07:47:41,454 WARNING django.request: Bad Request: /api/auth/login/
+2026-11-30 07:47:41,749 WARNING django.request: Bad Request: /api/auth/login/
+ok
+test_debug_keeps_development_fallback (core.tests.test_settings.SecretKeySettingsTests.test_debug_keeps_development_fallback) ... ok
+test_missing_key_is_rejected_outside_debug (core.tests.test_settings.SecretKeySettingsTests.test_missing_key_is_rejected_outside_debug) ... ok
+test_placeholder_key_is_rejected_outside_debug (core.tests.test_settings.SecretKeySettingsTests.test_placeholder_key_is_rejected_outside_debug) ... ok
+test_real_key_is_accepted_outside_debug (core.tests.test_settings.SecretKeySettingsTests.test_real_key_is_accepted_outside_debug) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 16.248s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+exit_code=0 duracao_s=17.191047643

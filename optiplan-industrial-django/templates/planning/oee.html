@@ -1,0 +1,7 @@
+{% extends "planning/base.html" %}{% block title %}OEE · OptiPlan{% endblock %}
+{% block content %}<h2>Histórico de OEE</h2><p class="muted">{{ count }} registros encontrados. Os valores são preservados por equipamento, origem, período e turno.</p>
+<div class="panel"><p><a class="btn" href="/admin/planning/oeerecord/add/">Cadastrar OEE</a> <a href="/admin/planning/oeerecord/">Gerenciar histórico completo</a></p>
+<table><thead><tr><th>Equipamento</th><th>OEE</th><th>Origem</th><th>Período</th><th>Turno</th><th>Referência</th></tr></thead><tbody>
+{% for r in records %}<tr><td>{{ r.equipment.name }}</td><td><b>{{ r.value_percent|floatformat:1 }}%</b></td><td>{{ r.get_source_display }}</td><td>{{ r.period|default:"—" }}</td><td>{{ r.shift|default:"—" }}</td><td>{{ r.reference_date|default:"—" }}</td></tr>
+{% empty %}<tr><td colspan="6">Nenhum OEE importado ou cadastrado. Importe a planilha novamente para carregar os registros COGTIVE.</td></tr>{% endfor %}
+</tbody></table></div>{% endblock %}

@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.venv
+venv
+__pycache__
+*.pyc
+db.sqlite3
+staticfiles
+media
+frontend
+docs
+backup_*.sql
+*.sql
+engine_runs/
+tests

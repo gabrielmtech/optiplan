@@ -1,0 +1,26 @@
+test_execucoes_sao_imutaveis_e_nao_sobrescrevem (tests.engine.test_orchestrator.Historico.test_execucoes_sao_imutaveis_e_nao_sobrescrevem) ... ok
+test_buffer_zero_sem_dados_e_encartuchadeira_nao_mapeada (tests.engine.test_orchestrator.Operacional.test_buffer_zero_sem_dados_e_encartuchadeira_nao_mapeada) ... ok
+test_campanha_ativa_gera_setup_por_vencimento_e_realimenta_o_milp (tests.engine.test_orchestrator.Operacional.test_campanha_ativa_gera_setup_por_vencimento_e_realimenta_o_milp) ... ok
+test_campanha_nao_ativa_sem_validacao_e_sem_mapeamento (tests.engine.test_orchestrator.Operacional.test_campanha_nao_ativa_sem_validacao_e_sem_mapeamento) ... ok
+test_dado_desatualizado_do_monitorador_e_sinalizado (tests.engine.test_orchestrator.Operacional.test_dado_desatualizado_do_monitorador_e_sinalizado) ... ok
+test_laco_entre_camadas_reduz_capacidade_quando_o_plano_nao_cabe (tests.engine.test_orchestrator.Operacional.test_laco_entre_camadas_reduz_capacidade_quando_o_plano_nao_cabe) ... ok
+test_materiais_pendentes_sem_bom (tests.engine.test_orchestrator.Operacional.test_materiais_pendentes_sem_bom) ... ok
+test_modo_operacional_sem_calendario_da_erro_claro (tests.engine.test_orchestrator.Operacional.test_modo_operacional_sem_calendario_da_erro_claro) ... ok
+test_planejamento_continua_com_monitorador_indisponivel (tests.engine.test_orchestrator.Operacional.test_planejamento_continua_com_monitorador_indisponivel) ... ok
+test_trocas_de_codigo_geram_setup_e_linha_do_tempo_valida (tests.engine.test_orchestrator.Operacional.test_trocas_de_codigo_geram_setup_e_linha_do_tempo_valida) ... ok
+test_valor_bloqueado_no_operacional (tests.engine.test_orchestrator.Operacional.test_valor_bloqueado_no_operacional) ... ok
+test_explicacao_derivada_dos_dados (tests.engine.test_orchestrator.Paridade.test_explicacao_derivada_dos_dados) ... ok
+test_politicas_lado_a_lado_e_divergencia_explicada_sem_forcar_igualdade (tests.engine.test_orchestrator.Paridade.test_politicas_lado_a_lado_e_divergencia_explicada_sem_forcar_igualdade) ... Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+ok
+test_resposta_rotula_a_referencia_como_reconstruida (tests.engine.test_orchestrator.Paridade.test_resposta_rotula_a_referencia_como_reconstruida) ... ok
+test_sem_divergencia_quando_nao_ha_problema_de_dados (tests.engine.test_orchestrator.Paridade.test_sem_divergencia_quando_nao_ha_problema_de_dados) ... ok
+test_snapshot_reproduzivel (tests.engine.test_orchestrator.Paridade.test_snapshot_reproduzivel) ... ok
+test_valor_bloqueado_com_mensagem_e_unidades_funciona (tests.engine.test_orchestrator.Paridade.test_valor_bloqueado_com_mensagem_e_unidades_funciona) ... ok
+test_operacional_v10_real (tests.engine.test_orchestrator.V10Real.test_operacional_v10_real) ... ok
+test_paridade_v10_real (tests.engine.test_orchestrator.V10Real.test_paridade_v10_real) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 50.885s
+
+OK

@@ -1,0 +1,23 @@
+test_com_dados_suficientes_estima_pela_equacao (tests.engine.test_rules_flow_materials_adapters.BufferEPerdas.test_com_dados_suficientes_estima_pela_equacao) ... ok
+test_encartuchadeira_define_a_quantidade_final_e_a_diferenca_e_perda (tests.engine.test_rules_flow_materials_adapters.BufferEPerdas.test_encartuchadeira_define_a_quantidade_final_e_a_diferenca_e_perda) ... ok
+test_encartuchado_maior_que_envasado_e_inconsistencia (tests.engine.test_rules_flow_materials_adapters.BufferEPerdas.test_encartuchado_maior_que_envasado_e_inconsistencia) ... ok
+test_sem_dados_buffer_zero (tests.engine.test_rules_flow_materials_adapters.BufferEPerdas.test_sem_dados_buffer_zero) ... ok
+test_sem_mapeamento_a_quantidade_final_fica_indefinida (tests.engine.test_rules_flow_materials_adapters.BufferEPerdas.test_sem_mapeamento_a_quantidade_final_fica_indefinida) ... ok
+test_serie_inconsistente_nao_inventa_buffer_negativo (tests.engine.test_rules_flow_materials_adapters.BufferEPerdas.test_serie_inconsistente_nao_inventa_buffer_negativo) ... ok
+test_encartuchadeira_so_com_mapeamento (tests.engine.test_rules_flow_materials_adapters.CampanhaEPapeis.test_encartuchadeira_so_com_mapeamento) ... ok
+test_sem_duracao_a_campanha_fica_desligada (tests.engine.test_rules_flow_materials_adapters.CampanhaEPapeis.test_sem_duracao_a_campanha_fica_desligada) ... ok
+test_sem_validacao_a_campanha_fica_desligada_mesmo_com_15_dias (tests.engine.test_rules_flow_materials_adapters.CampanhaEPapeis.test_sem_validacao_a_campanha_fica_desligada_mesmo_com_15_dias) ... ok
+test_so_equipamento_mapeado_como_envasadora_recebe_campanha (tests.engine.test_rules_flow_materials_adapters.CampanhaEPapeis.test_so_equipamento_mapeado_como_envasadora_recebe_campanha) ... ok
+test_compra_futura_nao_e_material_disponivel_hoje (tests.engine.test_rules_flow_materials_adapters.Materiais.test_compra_futura_nao_e_material_disponivel_hoje) ... ok
+test_material_limitante_define_o_maximo (tests.engine.test_rules_flow_materials_adapters.Materiais.test_material_limitante_define_o_maximo) ... ok
+test_ordem_estoque_compra_confirmada_compra_prevista_como_risco (tests.engine.test_rules_flow_materials_adapters.Materiais.test_ordem_estoque_compra_confirmada_compra_prevista_como_risco) ... ok
+test_sem_bom_fica_pendente_de_dados_e_nao_inventa_consumo (tests.engine.test_rules_flow_materials_adapters.Materiais.test_sem_bom_fica_pendente_de_dados_e_nao_inventa_consumo) ... ok
+test_dado_antigo_e_sinalizado_como_desatualizado (tests.engine.test_rules_flow_materials_adapters.Monitorador.test_dado_antigo_e_sinalizado_como_desatualizado) ... ok
+test_duplicados_e_fora_de_ordem (tests.engine.test_rules_flow_materials_adapters.Monitorador.test_duplicados_e_fora_de_ordem) ... ok
+test_excecao_do_adaptador_e_contida (tests.engine.test_rules_flow_materials_adapters.Monitorador.test_excecao_do_adaptador_e_contida) ... ok
+test_indisponibilidade_nao_propaga_erro (tests.engine.test_rules_flow_materials_adapters.Monitorador.test_indisponibilidade_nao_propaga_erro) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.001s
+
+OK

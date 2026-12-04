@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}OptiPlan Industrial{% endblock %}</title>
+<style>
+:root{--navy:#142b4a;--blue:#176b87;--ink:#172b43;--muted:#667085;--line:#dce4ed;--bg:#f3f6fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Inter,Segoe UI,Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:20px clamp(18px,5vw,70px)}header h1{margin:0 0 5px;font-size:25px}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:0 clamp(18px,5vw,70px);display:flex;gap:8px;flex-wrap:wrap}
+nav a{padding:14px 12px;color:#344054;text-decoration:none;font-weight:600}nav a:hover{color:var(--blue);background:#f5fafc}
+main{max-width:1320px;margin:28px auto;padding:0 20px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}.metric{font-size:28px;font-weight:750;margin-top:8px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}
+a{color:#176bba}.btn{display:inline-block;background:#176b87;color:#fff;padding:9px 14px;border-radius:7px;text-decoration:none;border:0;cursor:pointer}
+select,input{padding:9px;border:1px solid #cbd5e1;border-radius:7px;background:white;color:var(--ink);max-width:100%}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f7f9fc;font-size:12px;color:#475467}
+.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#e8f3f7;color:#14556b;font-size:12px}
+.route{display:flex;align-items:stretch;gap:10px;overflow-x:auto;padding:12px 2px}
+.step{min-width:190px;max-width:240px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:14px}
+.arrow{align-self:center;color:#98a2b3;font-size:24px}
+.flowgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.flowcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+.warning{color:#9a6700;background:#fff7e6;padding:10px;border-radius:8px}
+@media(max-width:650px){header{padding:18px}main{padding:0 12px}th,td{padding:8px;font-size:12px}}
+</style></head><body>
+<header><h1>OptiPlan Industrial</h1><div>Planejamento, capacidade e otimização da produção</div></header>
+<nav><a href="/">Visão geral</a><a href="/rotas/">Rotas por produto</a><a href="/fluxo-industrial/">Fluxo industrial</a><a href="/oee/">OEE</a><a href="/capacidade/">Capacidade</a><a href="/admin/">Administração</a><a href="/api/docs/">API</a>{% if user.is_authenticated %}<form method="post" action="{% url 'logout' %}" style="margin-left:auto;display:flex;align-items:center">{% csrf_token %}<button class="btn" type="submit">Sair ({{ user.get_username }})</button></form>{% endif %}</nav>
+<main>{% block content %}{% endblock %}</main></body></html>

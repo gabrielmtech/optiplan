@@ -1,0 +1,34 @@
+/* OptiPlan — design tokens. Identidade: azul-marinho industrial com acento ciano/turquesa. */
+:root {
+  --op-navy-950: #061625;
+  --op-navy-900: #0b2239;
+  --op-navy-800: #12304d;
+  --op-navy-700: #1b4467;
+  --op-teal: #14b8a6;
+  --op-cyan: #22d3ee;
+  --op-accent-gradient: linear-gradient(135deg, #14b8a6 0%, #22d3ee 100%);
+
+  --op-bg: #f1f5f9;
+  --op-surface: #ffffff;
+  --op-surface-2: #f8fafc;
+  --op-border: #dbe3ec;
+  --op-text: #0f2236;
+  --op-muted: #5a6b7f;
+
+  --op-ok: #15803d;
+  --op-ok-bg: #dcfce7;
+  --op-warn: #92400e;
+  --op-warn-bg: #fef3c7;
+  --op-danger: #b91c1c;
+  --op-danger-bg: #fee2e2;
+  --op-info: #0e6a7a;
+  --op-info-bg: #cffafe;
+  --op-neutral-bg: #e8eef5;
+
+  --op-radius: 12px;
+  --op-radius-sm: 8px;
+  --op-shadow: 0 1px 2px rgba(11, 34, 57, 0.06), 0 4px 14px rgba(11, 34, 57, 0.06);
+  --op-sidebar-width: 272px;
+  --op-font: "Segoe UI", Inter, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --op-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
