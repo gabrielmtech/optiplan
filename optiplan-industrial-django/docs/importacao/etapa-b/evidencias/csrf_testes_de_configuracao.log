@@ -1,0 +1,16 @@
+Found 8 test(s).
+Skipping setup of unused database(s): default.
+System check identified no issues (0 silenced).
+test_producao_com_variavel_vazia_nao_confia_em_localhost (core.tests.test_settings.CsrfTrustedOriginsTests.test_producao_com_variavel_vazia_nao_confia_em_localhost) ... ok
+test_valor_explicito_e_respeitado (core.tests.test_settings.CsrfTrustedOriginsTests.test_valor_explicito_e_respeitado) ... ok
+test_variavel_ausente_em_debug_usa_o_padrao_do_vite (core.tests.test_settings.CsrfTrustedOriginsTests.test_variavel_ausente_em_debug_usa_o_padrao_do_vite) ... ok
+test_variavel_vazia_em_debug_usa_o_padrao_do_vite (core.tests.test_settings.CsrfTrustedOriginsTests.test_variavel_vazia_em_debug_usa_o_padrao_do_vite) ... ok
+test_debug_keeps_development_fallback (core.tests.test_settings.SecretKeySettingsTests.test_debug_keeps_development_fallback) ... ok
+test_missing_key_is_rejected_outside_debug (core.tests.test_settings.SecretKeySettingsTests.test_missing_key_is_rejected_outside_debug) ... ok
+test_placeholder_key_is_rejected_outside_debug (core.tests.test_settings.SecretKeySettingsTests.test_placeholder_key_is_rejected_outside_debug) ... ok
+test_real_key_is_accepted_outside_debug (core.tests.test_settings.SecretKeySettingsTests.test_real_key_is_accepted_outside_debug) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.425s
+
+OK

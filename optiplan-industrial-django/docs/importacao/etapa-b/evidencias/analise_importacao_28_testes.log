@@ -1,0 +1,36 @@
+Found 28 test(s).
+Skipping setup of unused database(s): default.
+System check identified no issues (0 silenced).
+test_aba_ou_coluna_obrigatoria_ausente_e_fatal_com_mensagem (planning.test_import_analysis.Cabecalho.test_aba_ou_coluna_obrigatoria_ausente_e_fatal_com_mensagem) ... ok
+test_alias_legado_decricao_e_oee_cogtive_ainda_funcionam (planning.test_import_analysis.Cabecalho.test_alias_legado_decricao_e_oee_cogtive_ainda_funcionam) ... ok
+test_cabecalho_em_linhas_diferentes_e_mapeamento_por_nome (planning.test_import_analysis.Cabecalho.test_cabecalho_em_linhas_diferentes_e_mapeamento_por_nome) ... ok
+test_nomes_com_caixa_acento_e_espacos_diferentes (planning.test_import_analysis.Cabecalho.test_nomes_com_caixa_acento_e_espacos_diferentes) ... ok
+test_equipamento_incompleto_e_sem_horas_sao_sinalizados (planning.test_import_analysis.Equipamentos.test_equipamento_incompleto_e_sem_horas_sao_sinalizados) ... ok
+test_equipamento_sem_nome_e_duplicidades (planning.test_import_analysis.Equipamentos.test_equipamento_sem_nome_e_duplicidades) ... ok
+test_acima_de_100_em_coluna_fracao_nao_e_reescalado_nem_descartado_em_silencio (planning.test_import_analysis.OEE.test_acima_de_100_em_coluna_fracao_nao_e_reescalado_nem_descartado_em_silencio) ... ok
+test_coluna_em_percentual_sem_formato_e_dividida_por_100_de_forma_explicita (planning.test_import_analysis.OEE.test_coluna_em_percentual_sem_formato_e_dividida_por_100_de_forma_explicita) ... ok
+test_coluna_misturada_sem_formato_e_ambigua_e_pede_validacao (planning.test_import_analysis.OEE.test_coluna_misturada_sem_formato_e_ambigua_e_pede_validacao) ... ok
+test_formato_percentual_do_excel_e_fracao (planning.test_import_analysis.OEE.test_formato_percentual_do_excel_e_fracao) ... ok
+test_texto_com_simbolo_de_percentual (planning.test_import_analysis.OEE.test_texto_com_simbolo_de_percentual) ... ok
+test_zero_vazio_e_invalido_sao_tres_coisas_diferentes (planning.test_import_analysis.OEE.test_zero_vazio_e_invalido_sao_tres_coisas_diferentes) ... ok
+test_alternativas_preservadas_sem_combinar (planning.test_import_analysis.PlanilhaDeDezembro.test_alternativas_preservadas_sem_combinar) ... ok
+test_conflitos_e_duplicidades_reais_classificados (planning.test_import_analysis.PlanilhaDeDezembro.test_conflitos_e_duplicidades_reais_classificados) ... ok
+test_nenhuma_linha_some (planning.test_import_analysis.PlanilhaDeDezembro.test_nenhuma_linha_some) ... ok
+test_numeros_de_referencia_do_qa (planning.test_import_analysis.PlanilhaDeDezembro.test_numeros_de_referencia_do_qa) ... ok
+test_estrutura_similar_e_conciliada (planning.test_import_analysis.PlanilhaDeFevereiroComplementar.test_estrutura_similar_e_conciliada) ... ok
+test_codigos_alfanumericos_e_zeros_a_esquerda_preservados_como_texto (planning.test_import_analysis.Produtos.test_codigos_alfanumericos_e_zeros_a_esquerda_preservados_como_texto) ... ok
+test_duplicidade_identica_e_registrada_sem_perder_linhas (planning.test_import_analysis.Produtos.test_duplicidade_identica_e_registrada_sem_perder_linhas) ... ok
+test_linhas_sem_codigo_ou_nome_sao_ignoradas_com_aba_linha_e_campo (planning.test_import_analysis.Produtos.test_linhas_sem_codigo_ou_nome_sao_ignoradas_com_aba_linha_e_campo) ... ok
+test_mesmo_codigo_com_informacoes_divergentes_e_conflito_e_nada_e_escolhido (planning.test_import_analysis.Produtos.test_mesmo_codigo_com_informacoes_divergentes_e_conflito_e_nada_e_escolhido) ... ok
+test_alternativas_sao_preservadas_sem_combinacoes_artificiais (planning.test_import_analysis.Rotas.test_alternativas_sao_preservadas_sem_combinacoes_artificiais) ... ok
+test_duplicidade_identica_x_conflito_de_papel_x_conflito_de_velocidade (planning.test_import_analysis.Rotas.test_duplicidade_identica_x_conflito_de_papel_x_conflito_de_velocidade) ... ok
+test_etapas_de_produto_em_conflito_ficam_retidas (planning.test_import_analysis.Rotas.test_etapas_de_produto_em_conflito_ficam_retidas) ... ok
+test_papel_desconhecido_e_alerta_mas_nao_perde_a_etapa (planning.test_import_analysis.Rotas.test_papel_desconhecido_e_alerta_mas_nao_perde_a_etapa) ... ok
+test_posicao_sem_oficial_produto_e_equipamento_nao_cadastrados_nao_criam_cadastro (planning.test_import_analysis.Rotas.test_posicao_sem_oficial_produto_e_equipamento_nao_cadastrados_nao_criam_cadastro) ... ok
+test_sequencia_invalida_e_equipamento_ausente_sao_ignorados_com_motivo (planning.test_import_analysis.Rotas.test_sequencia_invalida_e_equipamento_ausente_sao_ignorados_com_motivo) ... ok
+test_velocidade_e_lote_sao_lidos_das_colunas_reais (planning.test_import_analysis.Rotas.test_velocidade_e_lote_sao_lidos_das_colunas_reais) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 32.754s
+
+OK

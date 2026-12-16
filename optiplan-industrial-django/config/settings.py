@@ -13,7 +13,11 @@ def env_bool(name: str, default: bool = False) -> bool:
 
 
 def env_list(name: str, default: str = "") -> list[str]:
-    return [x.strip() for x in os.getenv(name, default).split(",") if x.strip()]
+    """Lista separada por vírgulas. Variável AUSENTE ou VAZIA usa o padrão (uma linha `NOME=` no .env não anula o padrão)."""
+    raw = os.getenv(name)
+    if raw is None or not raw.strip():
+        raw = default
+    return [x.strip() for x in raw.split(",") if x.strip()]
 
 
 DEBUG = env_bool("DEBUG", False)

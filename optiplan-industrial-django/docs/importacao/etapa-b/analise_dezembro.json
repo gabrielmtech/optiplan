@@ -1,0 +1,1332 @@
+{
+  "arquivo": "dez.xlsm",
+  "sha256": "5a0f8a795764c90a5d215e7f7eed455ea80d00b3ef3ef878d9939bcdb26bd398",
+  "contagens": {
+    "produtos": {
+      "linhas_lidas": 228,
+      "linhas_em_branco": 0,
+      "codigos_distintos": 226,
+      "aproveitadas": 224,
+      "duplicidades_identicas_(linhas_extras)": 0,
+      "retidas_por_conflito_(linhas)": 4,
+      "codigos_em_conflito": 2,
+      "ignoradas": 0,
+      "codigos_alfanumericos_preservados": 3
+    },
+    "equipamentos": {
+      "linhas_lidas": 61,
+      "nomes_distintos": 61,
+      "aproveitados": 61,
+      "duplicidades_identicas_(linhas_extras)": 0,
+      "retidos_por_conflito_(linhas)": 0,
+      "ignoradas": 0
+    },
+    "oee": {
+      "registros_identificados_(coluna_OEE)": 61,
+      "ok": 56,
+      "zero": 2,
+      "empty": 0,
+      "invalid": 0,
+      "above_100": 3,
+      "ambiguous_unit": 0,
+      "linhas_de_equipamento_retidas_sem_leitura": 0
+    },
+    "etapas": {
+      "produtos_distintos_nas_linhas_lidas": 151,
+      "equipamentos_distintos_nas_linhas_lidas": 59,
+      "linhas_com_Rota_Oficial_Sim": 645,
+      "linhas_com_Rota_Oficial_Nao": 124,
+      "linhas_lidas": 769,
+      "aproveitadas": 726,
+      "duplicidades_identicas_(linhas_extras)": 1,
+      "retidas_(conflito_ou_produto_retido)": 42,
+      "ignoradas": 0,
+      "papel_oficial": 621,
+      "papel_alternativo": 105,
+      "produtos_com_etapas": 149,
+      "posicoes_(produto,sequencia)": 616,
+      "posicoes_com_alternativas": 94,
+      "equipamentos_distintos": 58
+    }
+  },
+  "ocorrencias_por_codigo": {
+    "PRODUTO_CONFLITO": 2,
+    "EQUIPAMENTO_SEM_HORAS_DISPONIVEIS": 1,
+    "EQUIPAMENTO_SEM_HORAS_DE_DEBITO": 1,
+    "OEE_UNIDADE_DETECTADA": 1,
+    "OEE_ZERO": 2,
+    "OEE_ACIMA_DE_100": 3,
+    "ETAPA_CONFLITO": 10,
+    "ETAPA_DUPLICIDADE_IDENTICA": 1,
+    "ETAPA_DE_PRODUTO_RETIDO": 2,
+    "POSICAO_SEM_EQUIPAMENTO_OFICIAL": 34,
+    "POSICAO_COM_ETAPAS_DIFERENTES": 1,
+    "PRODUTO_DA_ROTA_NAO_CADASTRADO": 1
+  },
+  "ocorrencias_por_severidade": {
+    "error": 12,
+    "warning": 45,
+    "info": 2
+  },
+  "ocorrencias": [
+    {
+      "severity": "error",
+      "code": "PRODUTO_CONFLITO",
+      "sheet": "Produtos",
+      "row": 170,
+      "field": "family",
+      "value": "9069",
+      "message": "Código 9069 aparece 2× com informações DIVERGENTES em: family. Nenhuma linha foi escolhida: retido para análise.",
+      "key": "9069",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "family"
+        ],
+        "linhas": [
+          {
+            "linha": 170,
+            "code": "9069",
+            "official_code": "9069",
+            "name": "TRAMADOL HCL 100MG/2ML (A2) SOL INJ 2ML C/60 GEN",
+            "family": "50",
+            "project_code": "linha",
+            "site": "UPP-II"
+          },
+          {
+            "linha": 171,
+            "code": "9069",
+            "official_code": "9069",
+            "name": "TRAMADOL HCL 100MG/2ML (A2) SOL INJ 2ML C/60 GEN",
+            "family": "52",
+            "project_code": "linha",
+            "site": "UPP-II"
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "PRODUTO_CONFLITO",
+      "sheet": "Produtos",
+      "row": 200,
+      "field": "family",
+      "value": "9074",
+      "message": "Código 9074 aparece 2× com informações DIVERGENTES em: family. Nenhuma linha foi escolhida: retido para análise.",
+      "key": "9074",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "family"
+        ],
+        "linhas": [
+          {
+            "linha": 200,
+            "code": "9074",
+            "official_code": "9074",
+            "name": "DOPAMINA HCL 5MG/ML SOL INJ 10ML C/50 GEN",
+            "family": "52",
+            "project_code": "linha",
+            "site": "UPP-II"
+          },
+          {
+            "linha": 201,
+            "code": "9074",
+            "official_code": "9074",
+            "name": "DOPAMINA HCL 5MG/ML SOL INJ 10ML C/50 GEN",
+            "family": "51",
+            "project_code": "linha",
+            "site": "UPP-II"
+          }
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "EQUIPAMENTO_SEM_HORAS_DISPONIVEIS",
+      "sheet": "Equipamentos",
+      "row": 16,
+      "field": "Horas Disp",
+      "value": 0.0,
+      "message": "Equipamento 'BPF5 01 - EMB - INJ UPPII' com horas disponíveis zero (sem capacidade no período).",
+      "key": "BPF5 01 - EMB - INJ UPPII",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "code": "EQUIPAMENTO_SEM_HORAS_DE_DEBITO",
+      "sheet": "Equipamentos",
+      "row": 16,
+      "field": "Horas de Debito",
+      "value": null,
+      "message": "Equipamento 'BPF5 01 - EMB - INJ UPPII' sem 'Horas de Débito' preenchida (tratada como não informada, não como zero).",
+      "key": "BPF5 01 - EMB - INJ UPPII",
+      "action": "informativo",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "code": "OEE_UNIDADE_DETECTADA",
+      "sheet": "Equipamentos",
+      "row": null,
+      "field": "OEE",
+      "value": "fraction",
+      "message": "Coluna OEE: unidade de origem = fraction (formato percentual do Excel (o valor é guardado como fração: 0,41 aparece como 41%)). Representação interna: fração de 0 a 1.",
+      "key": "",
+      "action": "informativo",
+      "details": {
+        "unidade": "fraction",
+        "evidencia": "formato percentual do Excel (o valor é guardado como fração: 0,41 aparece como 41%)"
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "OEE_ZERO",
+      "sheet": "Equipamentos",
+      "row": 8,
+      "field": "OEE",
+      "value": 0,
+      "message": "OEE de 'ENCARTUCHADEIRA ECO 60' é ZERO informado: importável (não é valor ausente) e deve ser confirmado.",
+      "key": "ENCARTUCHADEIRA ECO 60",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "OEE_ZERO",
+      "sheet": "Equipamentos",
+      "row": 10,
+      "field": "OEE",
+      "value": 0,
+      "message": "OEE de 'MANIPULAÇÃO SUSPENSÃO' é ZERO informado: importável (não é valor ausente) e deve ser confirmado.",
+      "key": "MANIPULAÇÃO SUSPENSÃO",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "OEE_ACIMA_DE_100",
+      "sheet": "Equipamentos",
+      "row": 12,
+      "field": "OEE",
+      "value": 1.029,
+      "message": "OEE de 'BOX - PES - COL/INJ UPPII' = 102.9% (acima de 100%). Unidade da coluna: fraction. Valor mantido FORA da base até validação; nada foi reescalado.",
+      "key": "BOX - PES - COL/INJ UPPII",
+      "action": "retido_para_analise",
+      "details": {
+        "valor_fracao": 1.029
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "OEE_ACIMA_DE_100",
+      "sheet": "Equipamentos",
+      "row": 42,
+      "field": "OEE",
+      "value": 1.273,
+      "message": "OEE de 'HOGNER L 01 - ESTR - INJ UPPII' = 127.3% (acima de 100%). Unidade da coluna: fraction. Valor mantido FORA da base até validação; nada foi reescalado.",
+      "key": "HOGNER L 01 - ESTR - INJ UPPII",
+      "action": "retido_para_analise",
+      "details": {
+        "valor_fracao": 1.273
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "OEE_ACIMA_DE_100",
+      "sheet": "Equipamentos",
+      "row": 44,
+      "field": "OEE",
+      "value": 1.289,
+      "message": "OEE de 'HOGNER L 06 - ESTR - INJ UPPII' = 128.9% (acima de 100%). Unidade da coluna: fraction. Valor mantido FORA da base até validação; nada foi reescalado.",
+      "key": "HOGNER L 06 - ESTR - INJ UPPII",
+      "action": "retido_para_analise",
+      "details": {
+        "valor_fracao": 1.289
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 211,
+      "field": "role, considered",
+      "value": "3637",
+      "message": "Produto 3637, sequência 7, equipamento 'BPF5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "3637",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 211,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 150.0,
+            "lot": 520.0,
+            "considered": false
+          },
+          {
+            "linha": 665,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 150.0,
+            "lot": 520.0,
+            "considered": true
+          }
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "ETAPA_DUPLICIDADE_IDENTICA",
+      "sheet": "Rotas",
+      "row": 299,
+      "field": "Etapa",
+      "value": "4525",
+      "message": "Produto 4525, sequência 7, equipamento 'BP5 01 - EMB - INJ UPPII': 2 linhas idênticas. Aproveitada a linha 297.",
+      "key": "4525",
+      "action": "duplicidade_registrada",
+      "details": {
+        "linhas": [
+          {
+            "linha": 297,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 4200.0,
+            "lot": 10400.0,
+            "considered": false
+          },
+          {
+            "linha": 299,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 4200.0,
+            "lot": 10400.0,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 513,
+      "field": "role, speed, considered",
+      "value": "9069",
+      "message": "Produto 9069, sequência 5, equipamento 'REVISORA EISAI 1 - REV - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "9069",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "speed",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 513,
+            "role": "alternative",
+            "stage": "Revisão",
+            "speed": 250.0,
+            "lot": 4431.818,
+            "considered": false
+          },
+          {
+            "linha": 720,
+            "role": "official",
+            "stage": "Revisão",
+            "speed": 310.0,
+            "lot": 4431.818,
+            "considered": true
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 520,
+      "field": "role, considered",
+      "value": "9070",
+      "message": "Produto 9070, sequência 5, equipamento 'REVISORA BOSCH 01 - REV - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "9070",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 520,
+            "role": "official",
+            "stage": "Revisão",
+            "speed": 480.0,
+            "lot": 4181.82,
+            "considered": true
+          },
+          {
+            "linha": 731,
+            "role": "alternative",
+            "stage": "Revisão",
+            "speed": 479.99999999999994,
+            "lot": 4181.82,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 599,
+      "field": "role, speed, considered",
+      "value": "900017",
+      "message": "Produto 900017, sequência 3, equipamento 'REVISORA EISAI 1 - REV - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "900017",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "speed",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 599,
+            "role": "official",
+            "stage": "Revisão",
+            "speed": 18600.0,
+            "lot": 107000.0,
+            "considered": true
+          },
+          {
+            "linha": 601,
+            "role": "alternative",
+            "stage": "Revisão",
+            "speed": 12000.0,
+            "lot": 107000.0,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 638,
+      "field": "role",
+      "value": "2658",
+      "message": "Produto 2658, sequência 7, equipamento 'BP5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "2658",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role"
+        ],
+        "linhas": [
+          {
+            "linha": 638,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 350.0,
+            "lot": 1909.091,
+            "considered": false
+          },
+          {
+            "linha": 766,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 350.0,
+            "lot": 1909.091,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 644,
+      "field": "role, considered",
+      "value": "2659",
+      "message": "Produto 2659, sequência 7, equipamento 'BPF5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "2659",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 644,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 250.0,
+            "lot": 1829.541,
+            "considered": false
+          },
+          {
+            "linha": 753,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 250.0,
+            "lot": 1829.541,
+            "considered": true
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 735,
+      "field": "role, considered",
+      "value": "9070",
+      "message": "Produto 9070, sequência 7, equipamento 'BPF5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "9070",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 735,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 600.0,
+            "lot": 4181.82,
+            "considered": true
+          },
+          {
+            "linha": 764,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 600.0,
+            "lot": 4181.82,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 759,
+      "field": "role, considered",
+      "value": "9068",
+      "message": "Produto 9068, sequência 7, equipamento 'BPF5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "9068",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 759,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 500.0,
+            "lot": 8125.0,
+            "considered": true
+          },
+          {
+            "linha": 769,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 500.0,
+            "lot": 8125.0,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 760,
+      "field": "role",
+      "value": "8300",
+      "message": "Produto 8300, sequência 7, equipamento 'BPF5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "8300",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role"
+        ],
+        "linhas": [
+          {
+            "linha": 760,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 600.0,
+            "lot": 3060.0,
+            "considered": false
+          },
+          {
+            "linha": 761,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 600.0,
+            "lot": 3060.0,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "error",
+      "code": "ETAPA_CONFLITO",
+      "sheet": "Rotas",
+      "row": 767,
+      "field": "role, considered",
+      "value": "2146",
+      "message": "Produto 2146, sequência 7, equipamento 'BPF5 02 - EMB - INJ UPPII': 2 linhas divergentes (papel oficial × alternativo). Nenhuma foi escolhida: retidas para análise.",
+      "key": "2146",
+      "action": "retido_para_analise",
+      "details": {
+        "campos_divergentes": [
+          "role",
+          "considered"
+        ],
+        "linhas": [
+          {
+            "linha": 767,
+            "role": "official",
+            "stage": "Acond. Primário",
+            "speed": 600.0,
+            "lot": 1836.0,
+            "considered": true
+          },
+          {
+            "linha": 768,
+            "role": "alternative",
+            "stage": "Acond. Primário",
+            "speed": 600.0,
+            "lot": 1836.0,
+            "considered": false
+          }
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "ETAPA_DE_PRODUTO_RETIDO",
+      "sheet": "Rotas",
+      "row": 510,
+      "field": "Codigo PA",
+      "value": "9069",
+      "message": "13 etapa(s) do produto 9069 retidas porque o produto está em conflito na aba Produtos.",
+      "key": "9069",
+      "action": "retido_para_analise",
+      "details": {
+        "linhas": [
+          510,
+          512,
+          514,
+          515,
+          516,
+          517,
+          718,
+          724,
+          726,
+          729,
+          762,
+          763,
+          770
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "ETAPA_DE_PRODUTO_RETIDO",
+      "sheet": "Rotas",
+      "row": 549,
+      "field": "Codigo PA",
+      "value": "9074",
+      "message": "9 etapa(s) do produto 9074 retidas porque o produto está em conflito na aba Produtos.",
+      "key": "9074",
+      "action": "retido_para_analise",
+      "details": {
+        "linhas": [
+          549,
+          550,
+          551,
+          552,
+          553,
+          554,
+          555,
+          556,
+          557
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 41,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 1419, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "1419",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 48,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9269, sequência 1 (Envase): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9269",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_COM_ETAPAS_DIFERENTES",
+      "sheet": "Rotas",
+      "row": 57,
+      "field": "Etapa",
+      "value": [
+        "Manip. Principal",
+        "Pesagem"
+      ],
+      "message": "Produto 1985, sequência 1: a mesma posição tem etapas diferentes ['Manip. Principal', 'Pesagem'].",
+      "key": "1985",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 90,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2658, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "2658",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 93,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2658, sequência 7 (Acond. Primário): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "2658",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 98,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2659, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "2659",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 101,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2659, sequência 7 (Acond. Primário): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "2659",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 102,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2660, sequência 1 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "2660",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 134,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2768, sequência 1 (Pesagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "2768",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 159,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 2842, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "2842",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 224,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 4015, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "4015",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 254,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 4286, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "4286",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 264,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 4459, sequência 1 (Pesagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "4459",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 265,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 4459, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "4459",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 276,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 4496, sequência 8 (Acond. Secundário): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "4496",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 388,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 5198, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "5198",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 464,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 7547, sequência 5 (Revisão): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "7547",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 474,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 3703, sequência 4 (Acond. Secundário): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "3703",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 476,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 8369, sequência 1 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "8369",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 480,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 8985, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "8985",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 486,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9045, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9045",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 487,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9045, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9045",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 494,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9067, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9067",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 509,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9068, sequência 7 (Acond. Primário): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "9068",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 522,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9070, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "9070",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 525,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9070, sequência 7 (Acond. Primário): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9070",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 530,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9071, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9071",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 544,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9073, sequência 6 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9073",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 589,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 9780, sequência 1 (Rotulagem): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "9780",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 606,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 900025, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "900025",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 612,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 928283, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "928283",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 615,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 928283, sequência 4 (Autoclavação): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "928283",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 619,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 942833, sequência 5 (Revisão): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "942833",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 722,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 8300, sequência 5 (Revisão): nenhuma opção marcada como oficial (2 alternativa(s)). Rota oficial incompleta.",
+      "key": "8300",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "POSICAO_SEM_EQUIPAMENTO_OFICIAL",
+      "sheet": "Rotas",
+      "row": 728,
+      "field": "Rota Oficial",
+      "value": null,
+      "message": "Produto 8300, sequência 4 (Autoclavação): nenhuma opção marcada como oficial (1 alternativa(s)). Rota oficial incompleta.",
+      "key": "8300",
+      "action": "importavel_com_alerta",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "code": "PRODUTO_DA_ROTA_NAO_CADASTRADO",
+      "sheet": "Rotas",
+      "row": 511,
+      "field": "Codigo PA",
+      "value": "8300",
+      "message": "Produto 8300 ('HOSNIL 150MCG/ML SOL INJ  1ML  C/30 AMP') tem rota mas não está na aba Produtos. Nenhum cadastro foi criado automaticamente.",
+      "key": "8300",
+      "action": "importavel_com_alerta",
+      "details": {}
+    }
+  ],
+  "abas": {
+    "produtos": {
+      "aba": "Produtos",
+      "linha_do_cabecalho": 4,
+      "linhas_de_dados": 228,
+      "linhas_em_branco": 0,
+      "colunas_mapeadas": {
+        "official_code": "Codigo Oficial",
+        "code": "Codigo",
+        "name": "Produto",
+        "family": "Familia",
+        "project_code": "Cod Projeto",
+        "site": "Site",
+        "has_route": "Tem Rota",
+        "scenario": "Cenário"
+      },
+      "colunas_nao_mapeadas": [
+        "Chave",
+        "Cod Semi",
+        "Descrição Semi",
+        "Preço",
+        "Pendencia",
+        "Caixas",
+        "Fator Rendimento",
+        "lote padrão",
+        "Volume Previsto Uni S/ Rend",
+        "Volume Previsto Uni C/ Rend",
+        "Volume Previsto Caixa S/ Rend",
+        "Volume Previsto Caixa C/ Rend",
+        "Volume Previsto Lotes S/ rend",
+        "Volume Simulado Uni S/ Rend",
+        "Volume Simulado Uni C/ Rend",
+        "Volume Simulado Caixa S/ Rend",
+        "Volume Simulado Caixa C/ Rend",
+        "Volume Simulado Lotes S/ rend",
+        "Equipamento Gargalo",
+        "Chave Cód. & Equipamento gargalo",
+        "Corte em Unidades",
+        "Corte em Caixas",
+        "Corte em lotes",
+        "Coluna7",
+        "Coluna8",
+        "Coluna3",
+        "Coluna9",
+        "Coluna10",
+        "Coluna11",
+        "Carregamento Máximo",
+        "Gargalo",
+        "Coluna12"
+      ],
+      "campos_opcionais_ausentes": []
+    },
+    "equipamentos": {
+      "aba": "Equipamentos",
+      "linha_do_cabecalho": 3,
+      "linhas_de_dados": 61,
+      "linhas_em_branco": 0,
+      "colunas_mapeadas": {
+        "name": "Equipamento",
+        "site": "Site",
+        "sector": "Setor",
+        "stage": "Etapa",
+        "period": "Periodo",
+        "shift": "Turno",
+        "oee": "OEE",
+        "hours_available": "Horas Disp",
+        "hours_debit": "Horas de Debito",
+        "effective_time": "Tempo Efetivo",
+        "setup_h": "Padrão Setup h",
+        "troca_h": "Padrão Troca de Lote h",
+        "campaign_lots": "Campanha Máxima Validada Numero lotes",
+        "tag": "TAG"
+      },
+      "colunas_nao_mapeadas": [
+        "Tempo Necessário Previsto",
+        "Carragamento Previsto",
+        "Tempo Necessário Simulado",
+        "Carregamento Simulado",
+        "Chave",
+        "Correção calendário para modelo antigo",
+        "Carregamento Sem Paradas",
+        "Coluna4",
+        "Coluna5",
+        "Coluna6",
+        "12/36 Full",
+        "4",
+        "Turno 1"
+      ],
+      "campos_opcionais_ausentes": [
+        "oee_cogtive"
+      ]
+    },
+    "rotas": {
+      "aba": "Rotas",
+      "linha_do_cabecalho": 2,
+      "linhas_de_dados": 769,
+      "linhas_em_branco": 0,
+      "colunas_mapeadas": {
+        "product_code": "Codigo PA",
+        "product_name": "Descrição PA",
+        "stage": "Etapa",
+        "sequence": "Sequencia Interna Etapa",
+        "equipment": "Equipamento",
+        "official": "Rota Oficial",
+        "considered": "Rota Considerada",
+        "lot": "Lote Padrao PA CX",
+        "speed": "Velocidade Und PA/Hs"
+      },
+      "colunas_nao_mapeadas": [
+        "Ref considerar rota",
+        "Cenário",
+        "Considera na Meta PCP",
+        "Site",
+        "Area",
+        "Chave Prod",
+        "Junção",
+        "Lote Padrao SA",
+        "CX",
+        "TC h",
+        "Velocidade Und por hora",
+        "Vol. Prev CX S/ Rend",
+        "Tempo Prev Nec h",
+        "Carregamento Previsto %",
+        "Volume Sim CX S/ Rend",
+        "Tempo Simulado Nec h",
+        "Carregamento Simulado %",
+        "WIP Lotes Carregados",
+        "Simulação 1 Carregado CX",
+        "Simulação 2 Carregado CX",
+        "Simulação 3 Carregado CX2",
+        "Simulação 4 Carregado CX",
+        "Simulação 5 Carregado CX",
+        "Simulação 6 Carregado CX",
+        "Vol. cx S/ Rend Carregado",
+        "Tempo Necessário Carregado",
+        "Demanda em Lotes",
+        "Semi Acabado",
+        "Descrição Semi",
+        "Vol. Uni C/ Rend Carregado",
+        "Vol. Uni S/ Rend Carregado",
+        "Vol. CX C/ Rend Carregado",
+        "Valor Unitário Caixa Carregado",
+        "Valor Vol C/ Rend Carregado",
+        "Valor Vol S/ Rend Carregado",
+        "Lotes Simulado",
+        "Campanha Validada",
+        "Troca de Lote (HRS)",
+        "Setup (HRS)",
+        "Total HRS  Troca Lote",
+        "Total HRS Setup",
+        "Tempo Total (TROCA DE LOTE + SETUP)",
+        "Carregamento %",
+        "Carregamento Máx Rota %",
+        "Carregamento Min Etapa",
+        "chaveDuplicidade",
+        "Tecnologia de Emb. Secundária",
+        "Alta Toxicidade",
+        "Tecnologia de Fechamento de Cartucho",
+        "Caixa de Embarque \n(Faca)",
+        "Tipo de Cartucho (Faca)",
+        "Formato do Blister",
+        "Blister p/ Corte",
+        "Dimensões de Bula",
+        "Fam Pes",
+        "Fam Mani",
+        "Familia Compre",
+        "Familia Mis",
+        "Fam Rev",
+        "Fam Embi",
+        "Status Rota",
+        "WIP CX",
+        "REVESTIMENTO",
+        "DEMANDA TOTAL",
+        "Tipo Produto",
+        "Volume Carregado",
+        "formula sidney",
+        "TAG",
+        "Junção TAG COD",
+        "Velocidade Antiga",
+        "Junçãa SA TAG",
+        "Coluna3",
+        "Família meta"
+      ],
+      "campos_opcionais_ausentes": [
+        "utilization"
+      ]
+    }
+  },
+  "conciliacao": {
+    "produtos": {
+      "lidas": 228,
+      "aproveitadas": 224,
+      "duplicadas": 0,
+      "retidas": 4,
+      "ignoradas": 0,
+      "conciliado": true
+    },
+    "equipamentos": {
+      "lidas": 61,
+      "aproveitadas": 61,
+      "duplicadas": 0,
+      "retidas": 0,
+      "ignoradas": 0,
+      "conciliado": true
+    },
+    "etapas": {
+      "lidas": 769,
+      "aproveitadas": 726,
+      "duplicadas": 1,
+      "retidas": 42,
+      "ignoradas": 0,
+      "conciliado": true
+    }
+  }
+}
