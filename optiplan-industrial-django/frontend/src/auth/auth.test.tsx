@@ -120,7 +120,7 @@ describe("áreas", () => {
     expect(await screen.findByText("Base 2026")).toBeInTheDocument();
     const table = screen.getByRole("table");
     expect(within(table).getByText("Parcial")).toBeInTheDocument();
-    expect(within(table).getAllByText("5.000")).toHaveLength(2);
-    expect(screen.getByText(/heurística gulosa/i)).toBeInTheDocument();
+    expect(within(table).getAllByText("5.000")).toHaveLength(1);
+    expect(screen.getByRole("heading", { name: /Executar Motor/i })).toBeInTheDocument();
   });
 });

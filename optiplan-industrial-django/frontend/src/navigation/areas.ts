@@ -39,6 +39,21 @@ export const AREAS: AreaDefinition[] = [
     dependsOn: "Famílias, plantas e parâmetros novos exigem alteração de schema (Etapa 2B).",
   },
   {
+    key: "importacao", label: "Importação V10", path: "/importacao", icon: Boxes, status: "partial",
+    summary: "Upload, pré-análise (dry-run), conciliação de ocorrências e carga V10.",
+    planned: ["Reprocessamento automático de lotes após resolução de alias"],
+  },
+  {
+    key: "rotas", label: "Rotas", path: "/rotas", icon: GitCompareArrows, status: "partial",
+    summary: "Consulta de rotas mestre (Tabela5), variantes (Rotas_Abertas) e equipamentos alternativos.",
+    planned: ["Edição interativa de rotas"],
+  },
+  {
+    key: "oee", label: "OEE", path: "/oee", icon: Activity, status: "partial",
+    summary: "OEE importado vs manual vigente com histórico imutável.",
+    planned: ["Integração online COGTIVE"],
+  },
+  {
     key: "demand", label: "Demanda e metas", path: "/demanda-metas", icon: BarChart3, status: "planned",
     summary: "Metas por família, demanda por produto e comparação com a programação.",
     planned: ["Cadastro de metas por família", "Demanda pendente por período e prioridade", "Meta × programado × realizado"],

@@ -22,6 +22,7 @@ const productColumns: Column<Product>[] = [
 
 const equipmentColumns: Column<Equipment>[] = [
   { key: "name", header: "Equipamento", render: (e) => e.name },
+  { key: "tag", header: "TAG", render: (e) => e.tag ? <code>{e.tag}</code> : EMPTY },
   { key: "sector", header: "Setor", render: (e) => e.sector || EMPTY },
   { key: "stage", header: "Etapa padrão", render: (e) => e.stage || EMPTY },
   { key: "oee", header: "OEE no cadastro", align: "right", render: (e) => formatPercent(e.oee) },

@@ -109,17 +109,16 @@ def execute_heuristic(run):
     run.save()
     return run
 
-def execute_run(run):
-    if run.engine == OptimizationRun.Engine.CPSAT:
-        try:
-            import ortools  # noqa
-        except ImportError:
-            run.status = OptimizationRun.Status.FAILED
-            run.error_message = "OR-Tools não está instalado. O motor CP-SAT ainda não pode ser executado."
-            run.save()
-            return run
-        run.status = OptimizationRun.Status.FAILED
-        run.error_message = "Integração CP-SAT reservada para a próxima etapa; o pacote está instalado, mas o modelo industrial ainda não foi implementado."
-        run.save()
-        return run
+def execute_run(run, mode=None, objective=None, solver=None):
+    if mode in ("parity", "operational") or run.engine == OptimizationRun.Engine.CPSAT:
+        from planning.services.engine_adapter import execute_optiplan_engine
+        resolved_mode = mode or "operational"
+        resolved_obj = objective or (run.objective if run.objective in ("legacy", "units", "value") else "units")
+        resolved_solver = solver or "highs_direct"
+        return execute_optiplan_engine(
+            run,
+            mode=resolved_mode,
+            objective=resolved_obj,
+            solver=resolved_solver,
+        )
     return execute_heuristic(run)

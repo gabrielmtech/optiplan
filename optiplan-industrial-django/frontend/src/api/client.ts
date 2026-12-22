@@ -71,7 +71,9 @@ async function request<T>(method: string, path: string, options: RequestOptions 
 
   if (method !== "GET" && method !== "HEAD") {
     headers["X-CSRFToken"] = await csrfToken();
-    if (options.body !== undefined) {
+    if (options.body instanceof FormData) {
+      init.body = options.body;
+    } else if (options.body !== undefined) {
       headers["Content-Type"] = "application/json";
       init.body = JSON.stringify(options.body);
     }
@@ -97,4 +99,6 @@ async function request<T>(method: string, path: string, options: RequestOptions 
 export const api = {
   get: <T>(path: string, query?: ListParams, signal?: AbortSignal) => request<T>("GET", path, { query, signal }),
   post: <T>(path: string, body?: unknown, signal?: AbortSignal) => request<T>("POST", path, { body, signal }),
+  patch: <T>(path: string, body?: unknown, signal?: AbortSignal) => request<T>("PATCH", path, { body, signal }),
+  postForm: <T>(path: string, formData: FormData, signal?: AbortSignal) => request<T>("POST", path, { body: formData, signal }),
 };
